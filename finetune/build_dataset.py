@@ -110,9 +110,9 @@ TOPICS = [
       "I am Htet Myat Aung. I study second-year Computer Science (AI) at Royal Holloway. First Class."]),
     (["Why should we hire you?", "Why should our lab take you?", "What makes you a strong candidate?", "What sets you apart?",
       "What is your biggest strength?", "What are you best at?", "What's your superpower?"],
-     ["The pass rate on all 6 frontier LLMs is 100%, up from 0%. I evaluated 10 LLMs in my first-author study.",
+     ["I have 1 paper. First author. Submitted to TGA Bridge at AAAI-27.",
       "30+ applicants for my funded UROP. The only first-year selected.",
-      "I am an ML researcher who tests, builds and leads. The pass rate on all 6 frontier LLMs is 100%, up from 0%."]),
+      "I am an ML researcher who tests, builds and leads. I have 1 paper. First author. Submitted to TGA Bridge at AAAI-27."]),
 
     # ---- Availability and contact (About) -----------------------------------
     (["When are you available?", "When can you start?", "Are you looking for an internship?", "Are you open to work?",
@@ -197,14 +197,14 @@ TOPICS = [
 
     # ---- Publication -----------------------------------------------------------
     (["Have you published anything?", "Do you have any papers?", "Are you an author on anything?", "Do you have any publications?",
-      "What is LARP?", "Is your paper on arXiv?"],
-     ["I am first author of LARP: Learning Abstract Rules in Prolog via LLM Autoformalization. It is an arXiv preprint, in preparation."]),
+      "What is your paper?", "What did you submit to AAAI?", "Is your paper on arXiv?"],
+     ["I am first author of Do LLMs Autoformalize Rules or Memorise Grids? Testing Agent World Models in Prolog, with K. Stathis. It is submitted to the TGA Bridge, AAAI-27."]),
 
-    # ---- Upcoming: Formal Verification -------------------------------------------
-    (["What's next for you?", "Do you have anything upcoming?", "Have you done formal verification?",
-      "What will you do this winter?"],
-     ["I am an upcoming Formal Verification Student Researcher at the DICE Lab, Royal Holloway, Winter 2026.",
-      "Formal verification of digital twins: soundness and state guarantees."]),
+    # ---- Upcoming: Multi-Agent Hidden Profile ------------------------------------
+    (["What's next for you?", "Do you have anything upcoming?", "What will you do this winter?",
+      "Tell me about the hidden profile work.", "Who is Adrian?", "Are you doing multi-agent research?"],
+     ["I am an upcoming Multi-Agent Hidden Profile Student Researcher at the DICE Lab, Royal Holloway, Winter 2026, with Adrian Haret (Postdoc).",
+      "I am collaborating with Adrian Haret (Postdoc) on multi-agent hidden profile research."]),
 
     # ---- Sharper Logs -----------------------------------------------------------
     (["Do you have industry experience?", "Have you worked at a company?", "Tell me about Sharper Logs.",

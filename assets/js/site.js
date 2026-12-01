@@ -101,7 +101,7 @@
                 if (tag === "H3") line += "### ";
                 if (tag === "LI") item += 1;
                 node.childNodes.forEach(walk);
-                if (tag === "DT") line += ": ";              /* "100%: Pass rate on ..." */
+                if (tag === "DT") line += ": ";              /* "1 Paper: First author. ..." */
                 if (tag === "LI") {
                     item -= 1;
                     line = line.trimEnd();
@@ -154,8 +154,8 @@
         /* who he is, why hire him: About */
         yourself: "builds available", introduce: "builds available", summarise: "builds available",
         pitch: "builds available", hi: "builds available", hello: "builds available", hey: "builds available",
-        hire: "pass evaluated builds", strength: "pass evaluated builds", best: "pass evaluated builds",
-        candidate: "pass evaluated builds", superpower: "pass evaluated builds", apart: "pass evaluated builds",
+        hire: "paper submitted builds", strength: "paper submitted builds", best: "paper submitted builds",
+        candidate: "paper submitted builds", superpower: "paper submitted builds", apart: "paper submitted builds",
         available: "available summer", start: "available summer", free: "available summer", open: "available summer",
         internship: "available summer", role: "available summer", looking: "available summer",
         interest: "education background interests neurosymbolic interpretability evaluation", interested: "education background interests neurosymbolic interpretability evaluation",
@@ -170,13 +170,15 @@
         find: "found ceiling scaffolding", finding: "found ceiling scaffolding", discover: "found ceiling scaffolding",
         result: "found ceiling scaffolding", conclusion: "found ceiling scaffolding",
         test: "causal experiments pipeline", tested: "causal experiments pipeline", experiment: "causal experiments pipeline",
-        designed: "pipeline", improve: "schema lifted", competitive: "selected applied", author: "author report larp",
+        designed: "pipeline", improve: "schema lifted", competitive: "selected applied", author: "author report",
         bug: "evaluator fixed", mistake: "evaluator fixed",
         generalise: "memorise unguided ceiling scaffolding", generalize: "memorise unguided ceiling scaffolding",
-        publication: "publication larp preprint", publish: "publication larp preprint", published: "publication larp preprint",
-        preprint: "publication larp", arxiv: "publication larp", larp: "publication",
-        formal: "verification twins", verify: "formal verification", twin: "formal verification", upcoming: "upcoming winter",
-        next: "upcoming winter", future: "upcoming winter", symbolic: "neurosymbolic unification", logic: "prolog unification",
+        publication: "publication submitted tga", publish: "publication submitted tga", published: "publication submitted tga",
+        preprint: "publication submitted", arxiv: "publication submitted", aaai: "publication tga", tga: "publication tga",
+        adrian: "adrian haret", haret: "adrian haret", hidden: "hidden profile", profile: "hidden profile multi",
+        multi: "multi-agent hidden", agent: "multi-agent hidden", upcoming: "upcoming winter hidden",
+        next: "upcoming winter hidden", future: "upcoming winter hidden", symbolic: "neurosymbolic unification", logic: "prolog unification",
+        optional: "optional on-device", download: "optional on-device",
         /* work */
         now: "now", current: "now", currently: "now", working: "now", today: "now", latest: "now",
         job: "research engineer", company: "industry sharper", industry: "industry sharper", employer: "research",
@@ -204,7 +206,7 @@
         speak: "toolkit spoken",
         /* projects */
         project: "projects", built: "projects", build: "projects", made: "projects", shipped: "projects", portfolio: "projects",
-        paper: "publication larp replication", replicate: "replication", replicated: "replication",
+        paper: "publication submitted autoformalize", replicate: "replication", replicated: "replication",
         interpretability: "superposition anthropic", anthropic: "superposition", speech: "whisper spoken",
         imbalanced: "hazard", nasa: "hazard", hackathon: "hackathon",
     };
@@ -528,7 +530,7 @@
     const size = MODEL.sizeMB >= 1000 ? (MODEL.sizeMB / 1000).toFixed(1) + " GB" : MODEL.sizeMB + " MB";
     ui.hint.textContent = remembered
         ? "Already downloaded. It wakes in a few seconds."
-        : "Downloads a " + (requested ? "" : size + " ") + "model to your browser. One time.";
+        : "Optional. Downloads a " + (requested ? "" : size + " ") + "model to your browser. One time. Email is faster for hiring.";
 
     /* In a worker when the browser allows it; on the main thread otherwise. */
     const createEngine = async (options) => {

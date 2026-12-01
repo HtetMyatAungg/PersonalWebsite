@@ -3,7 +3,7 @@
 - Htet Myat Aung
 - ML researcher who tests, builds and leads.
 - Second-year Computer Science (AI) at Royal Holloway. First Class.
-- 100%: Pass rate on all 6 frontier LLMs. Up from 0%.
+- 1 Paper: First author. Submitted to TGA Bridge at AAAI-27.
 - 10 LLMs: Evaluated in my first-author study.
 - 300: Versioned datasets under my automated checks.
 - 30+: Applicants for my funded UROP. The only first-year selected.
@@ -18,9 +18,9 @@
 - The scaffolding effect: a schema in the prompt lifted pass rates from 0% to 100% on all 6 frontier models.
 - Built an open-source pipeline: 10 models, 6 frontier APIs and 4 local via Ollama. 40 configurations × 20 samples per cell. Automated Prolog repair loop.
 - Three-layer scoring: syntax, runtime, semantic F1. Found and fixed a silent evaluator bug. It zeroed every rule-based score.
-[Research: Formal Verification Student Researcher]
-- DICE Lab, Royal Holloway — Winter 2026 Upcoming
-- Formal verification of digital twins: soundness and state guarantees.
+[Research: Multi-Agent Hidden Profile Student Researcher]
+- DICE Lab, Royal Holloway, with Adrian Haret (Postdoc) — Winter 2026 Upcoming
+- Collaborating with Adrian Haret (Postdoc) on multi-agent hidden profile research.
 [Research: Volunteer Research Assistant]
 - DICE Lab, Royal Holloway — Mar 2026 – Now Volunteer
 - Built the authoring-to-validation toolchain for an LLM autoformalization benchmark. It spans 300 versioned datasets.
@@ -30,8 +30,8 @@
 - Built the k-fold cross-validation and benchmarking harness for a published 2026 intrusion detector. It is multi-objective-optimised, with 5 classes, on the ROAD CAN dataset.
 - Measured 98.2% test accuracy, a 9.7 KB model and 1.2 ms latency per sample. Target: one core, tight memory. XGBoost, scikit-learn.
 - Built a FastAPI backend for the demo.
-[Publication: LARP: Learning Abstract Rules in Prolog via LLM Autoformalization]
-- H. M. Aung (first author) — arXiv preprint In preparation
+[Publication: Do LLMs Autoformalize Rules or Memorise Grids? Testing Agent World Models in Prolog]
+- H. M. Aung, K. Stathis — Submitted TGA Bridge, AAAI-27
 [Projects: Toy Models of Superposition]
 - Replication · Interpretability
 - 11+ features in 5 dimensions
