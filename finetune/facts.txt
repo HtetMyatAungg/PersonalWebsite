@@ -73,12 +73,14 @@
 - Cut 40 hours of manual CRM research per batch to a 30-second LLM pipeline. — Per-company caching cut API calls 20%. Validation gates on every generated message. Per-record error isolation.
 [Background: Education]
 - BSc Computer Science (Artificial Intelligence) — Royal Holloway, University of London · Sep 2025 – Jun 2028
-- Research interests — Neurosymbolic AI, LLM evaluation, interpretability.
+[Background: Achievements]
 - First Class. Year 1 average 74%. — Linear Algebra 98%. Mathematical Methods 94%.
 - ISC Excellence Scholarship — 1 of 10 awarded, from 200 applicants.
 - UKCISA #WeAreInternational Student of the Year Award 2026 — Finalist. Top 5.
+- Auditing MSc seminars, by invitation — Seminars: NVIDIA Research, AI Safety, and Ethics.
+- Research interests — Neurosymbolic AI, LLM evaluation, interpretability.
+[Background: Certificate]
 - BlueDot Impact Technical AI Safety course — Taken in 2026.
-- Auditing MSc seminars, by invitation — Seminars: NIVDIA Research, AI Safety, and Ethics.
 [Toolkit]
 - ML: PyTorch, JAX, TensorFlow, XGBoost, scikit-learn, NumPy, pandas
 - Research: LLM evaluation, Autoformalization, Tool-use agents, Controlled experiments, Stratified cross-validation, Bootstrap confidence intervals
