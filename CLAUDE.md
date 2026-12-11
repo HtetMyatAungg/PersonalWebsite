@@ -83,7 +83,7 @@ CNAME, .nojekyll        Custom domain; stops Pages running Jekyll. Keep both.
    A thin progress line tracks scroll. `site.js` sets `aria-current` on the
    section under the header and clears it from Background downward.
 2. **Hero:** pill ("Available · Summer 2027 research internships") → name →
-   "ML researcher who *tests. / builds. / leads.*" (rolling word) → one line
+   "AI researcher who *tests. / builds. / leads.*" (rolling word) → one line
    of context → **Hire me**, LinkedIn (new tab),
    CV. Portrait on a yellow offset
    block, with a spinning "HIRE ME · SUMMER 2027" stamp that is itself a
