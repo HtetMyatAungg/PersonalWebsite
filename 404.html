@@ -5,7 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Page not found — Htet Myat Aung</title>
     <meta name="robots" content="noindex">
-    <link rel="icon" type="image/png" href="/assets/media/icon.png">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" href="/assets/media/favicon-32.png" sizes="32x32">
+    <link rel="apple-touch-icon" href="/assets/media/apple-touch-icon.png">
 
     <!-- Legacy URLs. GitHub Pages serves this file for any path that does not
          exist, so old links (on CVs already sent out, in search results) are
@@ -24,23 +26,32 @@
         })();
     </script>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Inter:wght@400..600&family=JetBrains+Mono:wght@400;500&display=swap">
+    <link rel="preload" href="/assets/fonts/jetbrains-mono.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/assets/css/site.css">
 </head>
 
 <body>
     <header class="site-header">
         <div class="container site-header__inner">
-            <a class="brand" href="/">
-                <img class="brand__avatar" src="/assets/media/avatar.jpg" alt="" width="34" height="34">
+            <a class="brand" href="/" aria-label="Htet Myat Aung, home">
+                <img class="brand__avatar" src="/assets/media/avatar.jpg" srcset="/assets/media/avatar.jpg 68w, /assets/media/avatar-136.jpg 136w" sizes="34px" alt="" width="34" height="34">
                 <span class="brand__name">Htet Myat Aung</span>
             </a>
-            <nav class="site-nav" aria-label="Primary">
-                <a class="nav__link" href="/#me">Me</a>
-                <a class="nav__link" href="https://www.linkedin.com/in/henry-htet-myat-aung/" target="_blank" rel="noopener">Talk to me</a>
-            </nav>
+            <details class="nav-menu">
+                <summary class="nav-menu__toggle">
+                    <span class="nav-menu__open">Menu</span>
+                    <span class="nav-menu__close">Close</span>
+                </summary>
+                <nav class="site-nav" aria-label="Primary">
+                    <a class="nav__link" href="/#me">Me</a>
+                    <a class="nav__link" href="/#work">Research</a>
+                    <a class="nav__link" href="/#publication">Publication</a>
+                    <a class="nav__link" href="/#projects">Projects</a>
+                    <a class="nav__link" href="/HtetMyatAung-CV.pdf" target="_blank" rel="noopener">CV</a>
+                    <a class="nav__link" href="https://www.linkedin.com/in/henry-htet-myat-aung/" target="_blank" rel="noopener">LinkedIn</a>
+                </nav>
+            </details>
             <a class="btn btn--primary btn--sm" href="mailto:henry.htetmyataung@gmail.com?subject=Let%27s%20talk">Hire me</a>
         </div>
     </header>

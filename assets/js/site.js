@@ -395,20 +395,45 @@
     }
 
     /* ---- Nav highlight -----------------------------------------------------
-       "Me" is current until #talk reaches the middle of the viewport. At and
-       below it no link is: "Talk to me" in the nav opens LinkedIn instead. */
-    const talkSection = document.getElementById("talk");
+       Me, Research, Publication and Projects light up while that section sits
+       under the header. Once Background arrives, none is current. LinkedIn
+       and CV are not page sections, so they never are. */
     const navLinks = document.querySelectorAll("[data-nav]");
+    const navSections = ["me", "work", "publication", "projects"];
+    const backgroundSection = document.getElementById("background");
 
-    if (talkSection && navLinks.length && canObserve) {
-        new IntersectionObserver((entries) => {
-            const entry = entries[0];
-            const current = entry.isIntersecting || entry.boundingClientRect.top < 0 ? "talk" : "me";
+    if (navLinks.length) {
+        const updateNav = () => {
+            const header = document.querySelector(".site-header");
+            const line = (header ? header.offsetHeight : 0) + 32;
+            let current = "me";
+            navSections.forEach((id) => {
+                const el = document.getElementById(id);
+                if (el && el.getBoundingClientRect().top <= line) current = id;
+            });
+            if (backgroundSection && backgroundSection.getBoundingClientRect().top <= line) current = "";
             navLinks.forEach((link) => {
-                if (link.dataset.nav === current) link.setAttribute("aria-current", "true");
+                if (current && link.dataset.nav === current) link.setAttribute("aria-current", "true");
                 else link.removeAttribute("aria-current");
             });
-        }, { rootMargin: "-50% 0px -50% 0px" }).observe(talkSection);
+        };
+        updateNav();
+        window.addEventListener("scroll", updateNav, { passive: true });
+        window.addEventListener("hashchange", updateNav);
+    }
+
+    /* The disclosure works without JS. This only closes it after a choice. */
+    const navMenu = document.querySelector(".nav-menu");
+    if (navMenu) {
+        navMenu.querySelectorAll("a").forEach((link) => {
+            link.addEventListener("click", () => { navMenu.open = false; });
+        });
+        document.addEventListener("click", (event) => {
+            if (navMenu.open && !navMenu.contains(event.target)) navMenu.open = false;
+        });
+        document.addEventListener("keydown", (event) => {
+            if (event.key === "Escape") navMenu.open = false;
+        });
     }
 
     /* ---- Copy-to-clipboard -------------------------------------------------

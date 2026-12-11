@@ -24,7 +24,7 @@
 [Research: Volunteer Research Assistant]
 - DICE Lab, Royal Holloway — Mar 2026 – Now Volunteer
 - Built the authoring-to-validation toolchain for an LLM autoformalization benchmark. It spans 300 versioned datasets.
-- Automated syntax and execution checks, for the GAMA and LELMA projects.
+- Automated syntax and execution checks for the GAMA and LELMA projects.
 [Research: Student Research Software Engineer, ML]
 - ISG Smart Card and IoT Security Centre, Royal Holloway — Oct – Dec 2026 Part-time
 - Built the k-fold cross-validation and benchmarking harness for a published 2026 intrusion detector. It is multi-objective-optimised, with 5 classes, on the ROAD CAN dataset.

@@ -12,18 +12,28 @@
     <meta property="og:title" content="Htet Myat Aung — ML researcher, open to Summer 2027 research internships">
     <meta property="og:description" content="Undergraduate ML researcher. First author of a TGA Bridge (AAAI-27) submission on LLM autoformalization. Open to Summer 2027 research internships in academic or industry AI labs.">
     <meta property="og:url" content="https://htetmyataung.uk/">
-    <meta property="og:image" content="https://htetmyataung.uk/assets/media/portrait.png">
+    <meta property="og:image" content="https://htetmyataung.uk/assets/media/og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Htet Myat Aung, ML researcher, open to Summer 2027 research internships">
     <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Htet Myat Aung — ML researcher, open to Summer 2027 research internships">
+    <meta name="twitter:description" content="Undergraduate ML researcher. First author of a TGA Bridge (AAAI-27) submission on LLM autoformalization. Open to Summer 2027 research internships in academic or industry AI labs.">
+    <meta name="twitter:image" content="https://htetmyataung.uk/assets/media/og.jpg">
+    <meta name="twitter:image:alt" content="Htet Myat Aung, ML researcher, open to Summer 2027 research internships">
 
-    <link rel="icon" type="image/png" href="/assets/media/icon.png">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" href="/assets/media/favicon-32.png" sizes="32x32">
+    <link rel="apple-touch-icon" href="/assets/media/apple-touch-icon.png">
 
     <!-- Must stay inline: marks JS as available before first paint, so scroll
          reveals can start hidden without ever hiding content when JS is off. -->
     <script>document.documentElement.className = "js";</script>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Inter:wght@400..600&family=JetBrains+Mono:wght@400;500&display=swap">
+    <!-- The pill (LCP) is JetBrains Mono. Preload it, and the display face,
+         so the first paint is not waiting on a third-party stylesheet. -->
+    <link rel="preload" href="/assets/fonts/jetbrains-mono.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/assets/css/site.css">
 
     <script type="application/ld+json">
@@ -52,14 +62,24 @@
 
     <header class="site-header">
         <div class="container site-header__inner">
-            <a class="brand" href="#me">
-                <img class="brand__avatar" src="/assets/media/avatar.jpg" alt="" width="34" height="34">
+            <a class="brand" href="#me" aria-label="Htet Myat Aung, home">
+                <img class="brand__avatar" src="/assets/media/avatar.jpg" srcset="/assets/media/avatar.jpg 68w, /assets/media/avatar-136.jpg 136w" sizes="34px" alt="" width="34" height="34">
                 <span class="brand__name">Htet Myat Aung</span>
             </a>
-            <nav class="site-nav" aria-label="Primary">
-                <a class="nav__link" href="#me" data-nav="me" aria-current="true">Me</a>
-                <a class="nav__link" href="https://www.linkedin.com/in/henry-htet-myat-aung/" target="_blank" rel="noopener">Talk to me</a>
-            </nav>
+            <details class="nav-menu">
+                <summary class="nav-menu__toggle">
+                    <span class="nav-menu__open">Menu</span>
+                    <span class="nav-menu__close">Close</span>
+                </summary>
+                <nav class="site-nav" aria-label="Primary">
+                    <a class="nav__link" href="#me" data-nav="me" aria-current="true">Me</a>
+                    <a class="nav__link" href="#work" data-nav="work">Research</a>
+                    <a class="nav__link" href="#publication" data-nav="publication">Publication</a>
+                    <a class="nav__link" href="#projects" data-nav="projects">Projects</a>
+                    <a class="nav__link" href="/HtetMyatAung-CV.pdf" target="_blank" rel="noopener">CV</a>
+                    <a class="nav__link" href="https://www.linkedin.com/in/henry-htet-myat-aung/" target="_blank" rel="noopener">LinkedIn</a>
+                </nav>
+            </details>
             <a class="btn btn--primary btn--sm" href="mailto:henry.htetmyataung@gmail.com?subject=Let%27s%20talk">Hire me</a>
         </div>
         <div class="scroll-progress" aria-hidden="true"></div>
@@ -88,14 +108,22 @@
                         <p class="hero__meta">Second-year Computer Science (AI) at Royal Holloway. First Class.</p>
                         <div class="hero__actions">
                             <a class="btn btn--primary btn--lg" href="mailto:henry.htetmyataung@gmail.com?subject=Let%27s%20talk">Hire me <span class="btn__arrow" aria-hidden="true">→</span></a>
-                            <a class="btn btn--lg" href="https://www.linkedin.com/in/henry-htet-myat-aung/" target="_blank" rel="noopener">Talk to me</a>
+                            <a class="btn btn--lg" href="https://www.linkedin.com/in/henry-htet-myat-aung/" target="_blank" rel="noopener">LinkedIn</a>
                             <a class="btn btn--lg btn--quiet" href="/HtetMyatAung-CV.pdf" target="_blank" rel="noopener">CV <span aria-hidden="true">↓</span></a>
                         </div>
                     </div>
 
                     <div class="hero__portrait">
-                        <img src="/assets/media/portrait.png" alt="Htet Myat Aung presenting his research" width="272" height="272">
-                        <a class="stamp" href="mailto:henry.htetmyataung@gmail.com?subject=Let%27s%20talk" aria-label="Hire me: send an email">
+                        <picture>
+                            <source type="image/avif"
+                                    srcset="/assets/media/portrait-320.avif 320w, /assets/media/portrait-512.avif 512w"
+                                    sizes="(max-width: 52rem) min(38vw, 12rem), min(19rem, 8rem + 14vw)">
+                            <source type="image/webp"
+                                    srcset="/assets/media/portrait-320.webp 320w, /assets/media/portrait-512.webp 512w"
+                                    sizes="(max-width: 52rem) min(38vw, 12rem), min(19rem, 8rem + 14vw)">
+                            <img src="/assets/media/portrait.jpg" alt="Htet Myat Aung presenting his research" width="512" height="512">
+                        </picture>
+                        <a class="stamp" href="mailto:henry.htetmyataung@gmail.com?subject=Let%27s%20talk" aria-label="HIRE ME · SUMMER 2027 · HIRE ME · SUMMER 2027 · →">
                             <svg viewBox="0 0 120 120" aria-hidden="true">
                                 <circle cx="60" cy="60" r="59"/>
                                 <path id="stamp-path" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0" fill="none"/>
@@ -177,7 +205,7 @@
                             <p class="job__when">Mar 2026 – Now <span>Volunteer</span></p>
                             <ul class="job__points">
                                 <li>Built the authoring-to-validation toolchain for an LLM autoformalization benchmark. It spans <mark>300 versioned datasets</mark>.</li>
-                                <li>Automated syntax and execution checks, for the GAMA and LELMA projects.</li>
+                                <li>Automated syntax and execution checks for the GAMA and LELMA projects.</li>
                             </ul>
                         </li>
 
@@ -425,7 +453,7 @@
                     <ul class="talk__notes">
                         <li>It answers only from this page.</li>
                         <li>Every answer is checked against it. <a class="text-link" href="/HtetMyatAung-CV.pdf" target="_blank" rel="noopener">My CV</a> has the rest.</li>
-                        <li>Hiring? <a class="text-link" href="mailto:henry.htetmyataung@gmail.com?subject=Let%27s%20talk">Email me</a> or use Talk to me above for LinkedIn. This chat is a fun extra.</li>
+                        <li>Hiring? <a class="text-link" href="mailto:henry.htetmyataung@gmail.com?subject=Let%27s%20talk">Email me</a> or use LinkedIn above. This chat is a fun extra.</li>
                     </ul>
                 </div>
 

@@ -162,7 +162,7 @@ TOPICS = [
      ["I am a Volunteer Research Assistant at the DICE Lab, Royal Holloway, since Mar 2026. I built the authoring-to-validation toolchain for an LLM autoformalization benchmark.",
       "I built the authoring-to-validation toolchain for an LLM autoformalization benchmark. It spans 300 versioned datasets."]),
     (["What checks did you build for the benchmark?", "What are GAMA and LELMA?", "How do you validate the benchmark?"],
-     ["Automated syntax and execution checks, for the GAMA and LELMA projects."]),
+     ["Automated syntax and execution checks for the GAMA and LELMA projects."]),
     (["What do you do at the Smart Card Centre?", "Tell me about the ISG role.", "Have you worked on security?",
       "Tell me about the intrusion detector."],
      ["I am a Student Research Software Engineer, ML, at the ISG Smart Card and IoT Security Centre, Royal Holloway, Oct to Dec 2026.",
