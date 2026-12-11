@@ -105,6 +105,34 @@
    2. BASE
    =========================================================================== */
 
+/* Self-hosted, subset to the weights the page uses, so the first paint does
+   not wait on fonts.googleapis.com. swap keeps text visible immediately; the
+   fallbacks below are size-matched so the swap does not reflow the hero. */
+@font-face {
+    font-family: "Bricolage Grotesque";
+    src: url("/assets/fonts/bricolage-grotesque.woff2") format("woff2");
+    font-weight: 600 800;
+    font-stretch: 75% 100%;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Inter";
+    src: url("/assets/fonts/inter.woff2") format("woff2");
+    font-weight: 400 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "JetBrains Mono";
+    src: url("/assets/fonts/jetbrains-mono.woff2") format("woff2");
+    font-weight: 400 500;
+    font-style: normal;
+    font-display: swap;
+}
+
 /* Until the web font arrives (or if it never does), headings are drawn in a
    system bold, which is wider: 7% wider than the regular display cut and 26%
    wider than the condensed one (both measured). Unadjusted, that wraps the
@@ -467,12 +495,40 @@ mark {
     letter-spacing: var(--tracking-tight);
 }
 
+.brand__name { white-space: nowrap; }
+
 .brand__avatar {
     width: 2.125rem;
     height: 2.125rem;
     border-radius: var(--radius-pill);
     object-fit: cover;
     border: var(--rule) solid var(--ink);
+}
+
+/* Wide screens show the links in the header row. Narrow screens fold them
+   into this disclosure, which works with JS off. The summary is hidden when
+   the row has room; author `display` overrides the closed-<details> hide. */
+.nav-menu__toggle {
+    display: none;
+    align-items: center;
+    padding: 0.4em 0.85em;
+    border-radius: var(--radius-pill);
+    font-size: var(--text-sm);
+    font-weight: 500;
+    color: var(--text-muted);
+    list-style: none;
+    cursor: pointer;
+}
+
+.nav-menu__toggle::-webkit-details-marker { display: none; }
+.nav-menu__toggle::marker { content: ""; }
+.nav-menu__close { display: none; }
+.nav-menu[open] .nav-menu__open { display: none; }
+.nav-menu[open] .nav-menu__close { display: inline; }
+
+.nav-menu[open] .nav-menu__toggle {
+    background: var(--mark);
+    color: var(--ink);
 }
 
 .site-nav {
@@ -487,13 +543,14 @@ mark {
     font-size: var(--text-sm);
     font-weight: 500;
     color: var(--text-muted);
+    white-space: nowrap;
     transition: color var(--duration-fast) var(--ease-out),
         background-color var(--duration-fast) var(--ease-out);
 }
 
 .nav__link:hover { color: var(--ink); }
 
-/* site.js moves aria-current between the two links as you scroll. */
+/* site.js moves aria-current to the section under the header. */
 .nav__link[aria-current="true"] {
     background: var(--mark);
     color: var(--ink);
@@ -519,6 +576,42 @@ mark {
 
 @keyframes progress {
     to { transform: scaleX(1); }
+}
+
+/* Closed <details> hides its contents with content-visibility, which wins
+   over display. On a wide screen the links stay in the row. */
+@media (min-width: 60.0625rem) {
+    .nav-menu::details-content {
+        display: block;
+        content-visibility: visible;
+    }
+}
+
+@media (max-width: 60rem) {
+    .nav-menu__toggle { display: inline-flex; }
+
+    .site-nav {
+        position: absolute;
+        z-index: 1;
+        top: 100%;
+        left: 0;
+        right: 0;
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        gap: var(--space-1);
+        max-height: calc(100dvh - var(--header-height) - var(--space-4));
+        padding: var(--space-3) clamp(1.125rem, 0.75rem + 2.5vw, 2.5rem) var(--space-4);
+        overflow: auto;
+        background: var(--bg);
+        border-bottom: var(--rule) solid var(--ink);
+    }
+
+    .nav-menu[open] .site-nav { display: flex; }
+
+    .nav__link {
+        padding: 0.85em 0.85em;
+    }
 }
 
 @media (max-width: 40rem) {
@@ -1225,6 +1318,11 @@ mark {
     width: clamp(12rem, 8rem + 14vw, 19rem);
     margin-right: var(--offset);
     animation: rise 900ms var(--ease-out) 200ms both;
+}
+
+.hero__portrait picture {
+    display: block;
+    width: 100%;
 }
 
 /* Photo on a yellow block that is offset like a misregistered print. */

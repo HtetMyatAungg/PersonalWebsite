@@ -12,9 +12,11 @@ decision, Nov 2026). Lead with research; industry work is secondary.
 
 ## Standing decisions — do not undo without being asked
 
-- **One page, two nav links: "Me" and "Talk to me".** "Talk to me" (in the
-  nav and in the hero) opens LinkedIn, by the owner's request; the chat is
-  reached by scrolling. Nothing else in the nav. No blog, no separate research or projects pages, no contact form. New
+- **One page.** The header nav is Me, Research, Publication, Projects, CV,
+  and LinkedIn. LinkedIn (in the nav and in the hero) opens LinkedIn in a new
+  tab; the chat is reached by scrolling. Below 60rem the links fold into a
+  Menu disclosure that works without JavaScript, so the header stays one row.
+  No blog, no separate research or projects pages, no contact form. New
   content goes into the "Me" section.
 - **White, black and one accent: highlighter yellow.** No purple, no blue, no
   teal, no decorative gradients, no dark theme, no theme toggle. The owner
@@ -49,8 +51,12 @@ index.html              The whole site: Me (hero, proof, research, publication,
 assets/css/site.css     The only stylesheet
 assets/js/site.js       The page script: motion, copy, demo dialog, the chat
 assets/js/llm-worker.js Three lines of code. Runs the chat model off the main thread.
-assets/media/           avatar.jpg (header), portrait.png (hero, og:image),
-                        icon.png (favicon), myanpay-demo.mp4 (39 MB, demo dialog)
+assets/fonts/           Self-hosted Bricolage Grotesque, Inter, JetBrains Mono (OFL)
+assets/media/           avatar.jpg (header, about 2×), portrait avif/webp/jpg,
+                        og.jpg (1200×630 share image), favicon-32.png,
+                        apple-touch-icon.png, myanpay-demo.mp4 (demo dialog)
+favicon.ico             Root favicon (16, 32, 48)
+robots.txt, sitemap.xml
 HtetMyatAung-CV.pdf     The CV. Overwrite it, keep the filename.
 finetune/               Training data for the "Talk to me" model (see below)
 CNAME, .nojekyll        Custom domain; stops Pages running Jekyll. Keep both.
@@ -60,7 +66,7 @@ CNAME, .nojekyll        Custom domain; stops Pages running Jekyll. Keep both.
 
 - Every internal `href`/`src` is **root-absolute** (`/assets/css/site.css`),
   because `404.html` is served at any depth. Do not add `<base href>`.
-- Anchors other things rely on: `#me`, `#talk`, `#work`, `#projects`, `#hire`.
+- Anchors other things rely on: `#me`, `#talk`, `#work`, `#publication`, `#projects`, `#hire`.
 - **Legacy redirects:** GitHub Pages serves `404.html` for any missing path.
   An inline script in its `<head>` forwards old URLs through the `moved`
   table (`/research/` → `/#work`, `/projects/` → `/#projects`, `/about.html`
@@ -71,13 +77,14 @@ CNAME, .nojekyll        Custom domain; stops Pages running Jekyll. Keep both.
 
 ## Page structure (`index.html`)
 
-1. **Header** (sticky): avatar + name → `#me`; nav `Me` / `Talk to me`
-   (LinkedIn, new tab); black **Hire me** button (mailto). A thin progress
-   line tracks scroll. `site.js` sets `aria-current` on "Me" above `#talk`
-   and clears it at and below.
+1. **Header** (sticky): avatar + name → `#me`; nav Me, Research
+   (`#work`), Publication, Projects, CV, LinkedIn (new tab). Below 60rem
+   those links sit in a Menu disclosure. Black **Hire me** button (mailto).
+   A thin progress line tracks scroll. `site.js` sets `aria-current` on the
+   section under the header and clears it from Background downward.
 2. **Hero:** pill ("Available · Summer 2027 research internships") → name →
    "ML researcher who *tests. / builds. / leads.*" (rolling word) → one line
-   of context → **Hire me**, Talk to me (opens LinkedIn, owner's request),
+   of context → **Hire me**, LinkedIn (new tab),
    CV. Portrait on a yellow offset
    block, with a spinning "HIRE ME · SUMMER 2027" stamp that is itself a
    mailto link. **Rolling words must be 7 characters or fewer** ("builds."):
@@ -380,7 +387,7 @@ Content is never hidden behind motion: reveals only start hidden when
 | How an answer is made | `PERSONA`, `[data-facts]`, `TOPICS`, `ALSO`, `notesFor`, `GLUE`, `supported`, `quote` | Reading the page runs first, before count-up rewrites numbers. |
 | Scroll reveal | `.reveal` | Clears its stagger delay afterwards so hovers stay instant. |
 | Count-up | `[data-count-to]` | The real number is in the HTML. |
-| Nav highlight | `[data-nav]`, `#talk` | "Me" is current above `#talk`; no link is at and below it. |
+| Nav highlight | `[data-nav]` | Current section under the header. Cleared from `#background` down. |
 | Copy | `[data-copy]` | Sets `data-copied` for 1.8 s. |
 | Demo dialog | `[data-demo]`, `[data-demo-open]` | The opener is a real link to the video, so it works without JS. Plays at 1.5×. |
 | Chat | `[data-chat]` and `[data-chat-*]` | See *Talk to me*. |

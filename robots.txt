@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://htetmyataung.uk/sitemap.xml
