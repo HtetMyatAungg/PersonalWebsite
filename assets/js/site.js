@@ -186,13 +186,14 @@
         optimising: "target core memory", constraint: "target core memory", hardware: "target core",
         security: "intrusion detector", benchmark: "benchmarking harness", accuracy: "measured accuracy",
         implemented: "implemented scratch", reliable: "validation gates", output: "validation gates",
-        /* education is the degree; grades, awards and interests sit under Achievements;
+        /* education is the degree plus First Class and the year-1 grades, in that
+           one entry. Awards and research interests sit under Achievements.
            BlueDot is the only certificate. */
         study: "education bsc holloway", studying: "education bsc holloway", degree: "education bsc", university: "education holloway",
-        grade: "achievements average", record: "achievements average", year: "achievements average class", class: "achievements average", graduate: "education", finish: "education", end: "education",
+        grade: "education average", record: "education average", year: "education average class", class: "education average", graduate: "education", finish: "education", end: "education",
         award: "achievements scholarship", won: "achievements scholarship", honour: "achievements scholarship",
-        module: "achievements", course: "certificate bluedot", covered: "achievements",
-        math: "achievements algebra", school: "education",
+        module: "education algebra", course: "certificate bluedot", covered: "education",
+        math: "education algebra", school: "education",
         certificate: "certificate bluedot", certified: "certificate bluedot",
         studied: "certificate bluedot", training: "certificate bluedot",
         /* leadership */
