@@ -106,13 +106,13 @@ TOPICS = [
     # ---- Pitch (About) ----------------------------------------------------
     (["Who are you?", "Tell me about yourself.", "Introduce yourself.", "Give me your elevator pitch.",
       "Who is Htet Myat Aung?", "Summarise yourself in a few lines."],
-     ["I am Htet Myat Aung. I am an ML researcher who tests, builds and leads.",
+     ["I am Htet Myat Aung. I am an AI researcher who tests, builds and leads.",
       "I am Htet Myat Aung. I study second-year Computer Science (AI) at Royal Holloway. First Class."]),
     (["Why should we hire you?", "Why should our lab take you?", "What makes you a strong candidate?", "What sets you apart?",
       "What is your biggest strength?", "What are you best at?", "What's your superpower?"],
      ["I have 1 paper. First author. Submitted to TGA Bridge at AAAI-27.",
       "30+ applicants for my funded UROP. The only first-year selected.",
-      "I am an ML researcher who tests, builds and leads. I have 1 paper. First author. Submitted to TGA Bridge at AAAI-27."]),
+      "I am an AI researcher who tests, builds and leads. I have 1 paper. First author. Submitted to TGA Bridge at AAAI-27."]),
 
     # ---- Availability and contact (About) -----------------------------------
     (["When are you available?", "When can you start?", "Are you looking for an internship?", "Are you open to work?",

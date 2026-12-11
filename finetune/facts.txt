@@ -1,7 +1,7 @@
 [About]
 - Available · Summer 2027 research internships
 - Htet Myat Aung
-- ML researcher who tests, builds and leads.
+- AI researcher who tests, builds and leads.
 - Second-year Computer Science (AI) at Royal Holloway. First Class.
 - 1 Paper: First author. Submitted to TGA Bridge at AAAI-27.
 - 10 LLMs: Evaluated in my first-author study.
