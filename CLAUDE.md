@@ -104,9 +104,14 @@ CNAME, .nojekyll        Custom domain; stops Pages running Jekyll. Keep both.
    its repo: Toy Models of Superposition, First-Order Unification Engine
    (the research pair), Financial Sentiment Classifier, NEO Hazard
    Classifier, Sentinel, MyanPay. MyanPay's "Watch demo" opens a `<dialog>`.
-8. **04 Background:** Leadership, then Industry (Sharper Logs) | Education
-   (`.facts` lists in a `.split`). Research interests are an Education item,
-   as on the CV.
+8. **04 Background:** Leadership (`#leadership`), then Industry (Sharper Logs)
+   | Education (`#education`), Achievements (`#achievements`), Certificate
+   (`#certificate`). `.facts` lists in a `.split`. Education is the Royal
+   Holloway degree only. Grades, the scholarship, the UKCISA award, the
+   invited MSc seminars and research interests are Achievements. None of
+   those rows are leadership roles, so Leadership is unchanged. BlueDot is
+   the only certificate, so the heading is singular, like Publication.
+   These lists are not in the header nav.
 9. **05 Toolkit:** `.skill-group` rows of `.tag`s: ML, Research, Languages,
    Engineering (the CV's groups, plus the methods from the previous CV), Spoken.
 10. **Talk to me** (`#talk`): intro + the `.chat` panel.
@@ -460,7 +465,7 @@ needs `localhost` or HTTPS. Before pushing:
   me is always visible.
 - The word "first" in a question can pull in the First-Order Unification
   Engine card (its heading words count triple). "Which project should I look
-  at first?" gets that card. `ALSO` maps `year` and `class` to Education so
+  at first?" gets that card. `ALSO` maps `year` and `class` to Achievements so
   "first year" and "First Class" still land there.
 - The research rewrite (Nov 2026) was not tested with the live model: it was
   not cached on the test browser. Topic routing and the answer check were

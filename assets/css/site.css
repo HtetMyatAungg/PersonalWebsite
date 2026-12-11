@@ -957,7 +957,7 @@ mark {
     .projects { grid-template-columns: minmax(0, 1fr); }
 }
 
-/* --- Fact lists (Education, Leadership, Industry) ------------------------- */
+/* --- Fact lists (Leadership, Industry, Education, Achievements, Certificate) */
 
 .list-title {
     padding-bottom: var(--space-3);
@@ -1365,7 +1365,7 @@ mark {
     align-items: start;
 }
 
-/* Two lists in one column (Leadership, then Industry). */
+/* A list-title after a list, in either column (Industry, Achievements, Certificate). */
 .split .facts + .list-title { margin-top: var(--space-7); }
 
 /* --- Talk to me ----------------------------------------------------------- */

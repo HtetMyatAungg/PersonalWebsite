@@ -158,8 +158,8 @@
         candidate: "paper submitted builds", superpower: "paper submitted builds", apart: "paper submitted builds",
         available: "available summer", start: "available summer", free: "available summer", open: "available summer",
         internship: "available summer", role: "available summer", looking: "available summer",
-        interest: "education background interests neurosymbolic interpretability evaluation", interested: "education background interests neurosymbolic interpretability evaluation",
-        focus: "education background interests neurosymbolic interpretability evaluation", passion: "education background interests neurosymbolic interpretability evaluation",
+        interest: "achievements interests background neurosymbolic interpretability evaluation", interested: "achievements interests background neurosymbolic interpretability evaluation",
+        focus: "achievements interests background neurosymbolic interpretability evaluation", passion: "achievements interests background neurosymbolic interpretability evaluation",
         contact: "email reply", reach: "email reply", touch: "email reply",
         located: "based", location: "based", live: "based",
         real: "version device", person: "version device", human: "version device", bot: "version device", talking: "version device",
@@ -186,12 +186,15 @@
         optimising: "target core memory", constraint: "target core memory", hardware: "target core",
         security: "intrusion detector", benchmark: "benchmarking harness", accuracy: "measured accuracy",
         implemented: "implemented scratch", reliable: "validation gates", output: "validation gates",
-        /* education */
-        study: "education bsc", studying: "education bsc", degree: "education bsc", university: "education holloway",
-        grade: "education average", record: "education average", year: "education average class", class: "education average", graduate: "education", finish: "education", end: "education",
-        award: "education scholarship", won: "education scholarship", honour: "education scholarship",
-        module: "education", course: "education bluedot", covered: "education modules",
-        math: "education algebra", school: "education",
+        /* education is the degree; grades, awards and interests sit under Achievements;
+           BlueDot is the only certificate. */
+        study: "education bsc holloway", studying: "education bsc holloway", degree: "education bsc", university: "education holloway",
+        grade: "achievements average", record: "achievements average", year: "achievements average class", class: "achievements average", graduate: "education", finish: "education", end: "education",
+        award: "achievements scholarship", won: "achievements scholarship", honour: "achievements scholarship",
+        module: "achievements", course: "certificate bluedot", covered: "achievements",
+        math: "achievements algebra", school: "education",
+        certificate: "certificate bluedot", certified: "certificate bluedot",
+        studied: "certificate bluedot", training: "certificate bluedot",
         /* leadership */
         lead: "leadership president founder", leader: "leadership president founder",
         outside: "leadership president", extracurricular: "leadership president",
