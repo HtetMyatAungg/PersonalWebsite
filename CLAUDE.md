@@ -5,10 +5,11 @@ Hand-written static HTML/CSS/JS: **no framework, no build step, no
 dependencies, no package.json.** Edit, commit, push to `main`, live in about a
 minute.
 
-**The site has one job: make a visitor want to hire Htet.** Every decision
-below serves that. **The audience is research labs:** the page sells him for
-Summer 2027 research internships in academic or industry AI labs (owner's
-decision, Nov 2026). Lead with research; industry work is secondary.
+**The site has one job: make a visitor want to take Htet on.** Every decision
+below serves that. **The audience is professors, labs and PIs:** the page
+sells him for Summer 2027 research assistantships (owner's decision, Dec
+2026; previously framed as research internships). Lead with research;
+industry work is secondary.
 
 ## Standing decisions — do not undo without being asked
 
@@ -24,7 +25,7 @@ decision, Nov 2026). Lead with research; industry work is secondary.
 - **Short sentences only.** No paragraph on the page is longer than about
   three short sentences. Numbers beat adjectives.
 - **The CV is the source of truth.** Every number and title on the page comes
-  from `HtetMyatAung-CV.pdf` (the one-page research CV, Nov 2026). Where the
+  from `HtetMyatAung-CV.pdf` (the one-page research CV, Dec 2026). Where the
   new CV reworded or corrected a fact, the page follows it. Some items come
   from the previous CV and are kept because they are still true: the
   Financial Sentiment, NEO and Sentinel projects, the leadership details
@@ -46,7 +47,7 @@ decision, Nov 2026). Lead with research; industry work is secondary.
 
 ```
 index.html              The whole site: Me (hero, proof, research, publication,
-                        projects, background, toolkit), Talk to me (chat), footer ("Hire me.")
+                        projects, background, toolkit), Talk to me (chat), footer ("Work with me.")
 404.html                Not-found page AND the legacy-URL redirect table
 assets/css/site.css     The only stylesheet
 assets/js/site.js       The page script: motion, copy, demo dialog, the chat
@@ -79,52 +80,57 @@ CNAME, .nojekyll        Custom domain; stops Pages running Jekyll. Keep both.
 
 1. **Header** (sticky): avatar + name → `#me`; nav Me, Research
    (`#work`), Publication, Projects, CV, LinkedIn (new tab). Below 60rem
-   those links sit in a Menu disclosure. Black **Hire me** button (mailto).
+   those links sit in a Menu disclosure. Black **Work with me** button (mailto).
    A thin progress line tracks scroll. `site.js` sets `aria-current` on the
    section under the header and clears it from Background downward.
-2. **Hero:** pill ("Available · Summer 2027 research internships") → name →
+2. **Hero:** pill ("Available · Summer 2027 research assistantships") → name →
    "AI researcher who *tests. / builds. / leads.*" (rolling word) → one line
-   of context → **Hire me**, LinkedIn (new tab),
+   of context → **Work with me**, LinkedIn (new tab),
    CV. Portrait on a yellow offset
-   block, with a spinning "HIRE ME · SUMMER 2027" stamp that is itself a
+   block, with a spinning "WORK WITH ME · SUMMER 2027" stamp that is itself a
    mailto link. **Rolling words must be 7 characters or fewer** ("builds."):
-   with "measures." the pitch wraps to two lines at 1280px and pushes Hire me
+   with "measures." the pitch wraps to two lines at 1280px and pushes Work with me
    off a 1280×600 screen. Measured.
-3. **Proof strip:** four numbers that count up: `100%` (pass rate, up from
-   0%), `10 LLMs` evaluated, `300` datasets checked, `30+` (UROP applicants;
-   the only first-year selected).
+3. **Proof strip:** four numbers that count up: `1` paper (first author,
+   under review at TGA Bridge, AAAI-27), `10 LLMs` evaluated, `300` BibTeX
+   entries parsed, `30+` (UROP applicants; the only first-year selected).
 4. **Ticker:** decorative skills marquee (`aria-hidden`).
-5. **01 Research** (`#work`): four `.job` rows in the CV's order: UROP,
-   Formal Verification (upcoming), Volunteer RA, ISG Smart Card and IoT
-   Security Centre. Source order is role, org, dates, points.
+5. **01 Research** (`#work`): three `.job` rows in the CV's order: UROP
+   (full-time, with the pipeline code link), Volunteer Research Assistant,
+   ISG Smart Card and IoT Security Centre (Sep – Dec 2026). Source order is
+   role, org, dates, points.
 6. **02 Publication** (`#publication`): LARP, as a `.job` row with no points
    (title, author, venue). Keep the heading one word: "Publications" is 1px
    too wide at 320px.
-7. **03 Projects:** six `.project` cards in two even columns, each linked to
-   its repo: Toy Models of Superposition, First-Order Unification Engine
-   (the research pair), Financial Sentiment Classifier, NEO Hazard
-   Classifier, Sentinel, MyanPay. MyanPay's "Watch demo" opens a `<dialog>`.
+7. **03 Projects:** seven `.project` cards in two columns. First is the
+   current one, Model Diversity in Multi-Agent LLM Deliberation (Dr Adrian
+   Haret, Dec 2026 – Present, HiddenBench), which has no repo link. Then
+   Toy Models of Superposition, First-Order Unification Engine, Financial
+   Sentiment Classifier, NEO Hazard Classifier, Sentinel, MyanPay. The last
+   six link to their repos. MyanPay's "Watch demo" opens a `<dialog>`.
 8. **04 Background:** Leadership (`#leadership`), then Industry (Sharper Logs)
    | Education (`#education`), Achievements (`#achievements`), Certificate
    (`#certificate`). `.facts` lists in a `.split`. Education is the Royal
-   Holloway degree, with First Class and the year-1 grades inside that one
-   entry. The scholarship, the UKCISA award, the invited MSc seminars and
-   research interests are Achievements. None of those rows are leadership
-   roles, so Leadership is unchanged. BlueDot is the only certificate, so
-   the heading is singular, like Publication.
+   Holloway degree, with the International Year One (ISC Diploma) grades
+   inside that one entry. The scholarship, the UKCISA award, the invited
+   MSc seminars and research interests are Achievements. None of those rows
+   are leadership roles. Leadership keeps the extra true details from the
+   previous CV (workshops, Dronathon, THE speaker, "selected from hundreds"),
+   with the dates the Dec 2026 CV states. BlueDot is the certificate; ARENA
+   (self-study, in progress) sits under the same heading, as on the CV.
    These lists are not in the header nav.
 9. **05 Toolkit:** `.skill-group` rows of `.tag`s: ML, Research, Languages,
    Engineering (the CV's groups, plus the methods from the previous CV), Spoken.
 10. **Talk to me** (`#talk`): intro + the `.chat` panel.
-11. **Footer** (`#hire`, black): giant "Hire me.", email button, copy button, links.
+11. **Footer** (`#hire`, black): giant "Work with me.", email button, copy button, links. The id stays `#hire` so old `/contact` links still land here.
 
 The 404 page copies the header (without `aria-current`) and loads no script.
 **A header change must be made in both files.**
 
 ### Content rules
 
-1. **The first screen sells.** Name, what he is, when he is free, and a Hire
-   me button must all be visible without scrolling, down to a 1280×600 laptop
+1. **The first screen sells.** Name, what he is, when he is free, and a Work
+   with me button must all be visible without scrolling, down to a 1280×600 laptop
    viewport and a 320px phone. This is tested; see *Checks*.
 2. **One fact, one home.** Nothing is said twice on the page, except the
    headline numbers in the proof strip.
@@ -336,7 +342,7 @@ JetBrains Mono (labels, dates, metrics).
 **Fallback fonts are size-matched, on purpose.** The two `@font-face` rules at
 the top of Base ("Display Fallback", "Display Fallback Tight") shrink the
 system bold to the web font's measured width. Without them the hero name
-wraps to three lines before the web font arrives and pushes "Hire me" off the
+wraps to three lines before the web font arrives and pushes "Work with me" off the
 first screen. `--text-hero` is also capped by viewport height (`17vh`) for
 the same reason. Do not remove either.
 
@@ -428,7 +434,7 @@ python3 -m http.server 8000   # from the repo root, then http://localhost:8000
 A server is required (`file://` has no root for `/assets/...`), and WebGPU
 needs `localhost` or HTTPS. Before pushing:
 
-- The first screen shows name, pitch, availability and Hire me at desktop
+- The first screen shows name, pitch, availability and Work with me at desktop
   width, on a short laptop (1280×600) and at 320–390px. Check once with web
   fonts blocked: the layout must be the same.
 - Nothing scrolls sideways at 320px.
@@ -461,13 +467,13 @@ needs `localhost` or HTTPS. Before pushing:
 - MyanPay, the Financial Sentiment, NEO and Sentinel projects, and some
   leadership details are on the site but not on the current CV. If the CV
   is the only thing a recruiter reads, they will not see them.
-- At exactly 1280×600 the bottom 6px of the hero's Hire me button fall below
-  the fold (it was the same before the research rewrite). The header's Hire
-  me is always visible.
+- At exactly 1280×600 the bottom of the hero's Work with me button can sit
+  on the fold. The header's Work with me is always visible.
 - The word "first" in a question can pull in the First-Order Unification
   Engine card (its heading words count triple). "Which project should I look
   at first?" gets that card. `ALSO` maps `year` and `class` to Education so
-  "first year" and "First Class" still land there.
+  "first year" still lands on the ISC Diploma grades. The page does not say
+  First Class.
 - The research rewrite (Nov 2026) was not tested with the live model: it was
   not cached on the test browser. Topic routing and the answer check were
   tested. Run the *Checks* list in Chrome before pushing.

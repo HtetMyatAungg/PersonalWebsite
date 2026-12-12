@@ -151,51 +151,62 @@
     /* Words visitors use that the page does not, and the page words they mean.
        Add a line here when a real question fails to find its topic. */
     const ALSO = {
-        /* who he is, why hire him: About */
+        /* who he is, and why a lab should take him on: About */
         yourself: "builds available", introduce: "builds available", summarise: "builds available",
         pitch: "builds available", hi: "builds available", hello: "builds available", hey: "builds available",
-        hire: "paper submitted builds", strength: "paper submitted builds", best: "paper submitted builds",
-        candidate: "paper submitted builds", superpower: "paper submitted builds", apart: "paper submitted builds",
-        available: "available summer", start: "available summer", free: "available summer", open: "available summer",
-        internship: "available summer", role: "available summer", looking: "available summer",
-        interest: "achievements interests background neurosymbolic interpretability evaluation", interested: "achievements interests background neurosymbolic interpretability evaluation",
-        focus: "achievements interests background neurosymbolic interpretability evaluation", passion: "achievements interests background neurosymbolic interpretability evaluation",
+        hire: "paper review builds available", strength: "paper review builds", best: "paper review builds",
+        candidate: "paper review builds", superpower: "paper review builds", apart: "paper review builds",
+        available: "available summer assistantship", start: "available summer assistantship", free: "available summer assistantship", open: "available summer assistantship",
+        internship: "available summer assistantship 2027", internships: "available summer assistantship 2027",
+        assistantship: "available summer assistantship open", assistantships: "available summer assistantship open",
+        role: "available summer assistant volunteer", looking: "available summer assistantship",
+        ra: "volunteer assistant typescript bibtex present",
+        pi: "professor stathis haret available",
+        interest: "achievements interests background neurosymbolic interpretability evaluation multi", interested: "achievements interests background neurosymbolic interpretability evaluation multi",
+        focus: "achievements interests background neurosymbolic interpretability evaluation multi", passion: "achievements interests background neurosymbolic interpretability evaluation multi",
         contact: "email reply", reach: "email reply", touch: "email reply",
         located: "based", location: "based", live: "based",
         real: "version device", person: "version device", human: "version device", bot: "version device", talking: "version device",
         private: "device leaves", privacy: "device leaves", data: "device leaves", store: "device leaves",
-        /* research */
-        research: "urop fellow", supervisor: "stathis prof", supervise: "stathis prof", advisor: "stathis prof",
-        supervised: "stathis prof", professor: "stathis prof",
-        find: "found ceiling scaffolding", finding: "found ceiling scaffolding", discover: "found ceiling scaffolding",
-        result: "found ceiling scaffolding", conclusion: "found ceiling scaffolding",
-        test: "causal experiments pipeline", tested: "causal experiments pipeline", experiment: "causal experiments pipeline",
-        designed: "pipeline", improve: "schema lifted", competitive: "selected applied", author: "author report",
-        bug: "evaluator fixed", mistake: "evaluator fixed",
+        /* research. "research" is already in every Research heading, so it is not
+           mapped onward: mapping it to the UROP made "research assistantship"
+           miss the availability line. */
+        supervisor: "stathis prof", supervise: "stathis prof", advisor: "stathis prof",
+        supervised: "stathis prof", professor: "stathis prof haret",
+        find: "showed ceiling scaffolding", finding: "showed ceiling scaffolding", discover: "showed ceiling scaffolding",
+        result: "showed ceiling scaffolding", conclusion: "showed ceiling scaffolding",
+        test: "causal tests pipeline", tested: "causal tests pipeline", experiment: "causal tests pipeline",
+        designed: "pipeline", improve: "schema lifted", competitive: "selected applied", author: "author paper",
+        bug: "bug fixed", mistake: "bug fixed",
         generalise: "memorise unguided ceiling scaffolding", generalize: "memorise unguided ceiling scaffolding",
-        publication: "publication submitted tga", publish: "publication submitted tga", published: "publication submitted tga",
-        preprint: "publication submitted", arxiv: "publication submitted", aaai: "publication tga", tga: "publication tga",
-        adrian: "adrian haret", haret: "adrian haret", hidden: "hidden profile", profile: "hidden profile multi",
-        multi: "multi-agent hidden", agent: "multi-agent hidden", upcoming: "upcoming winter hidden",
-        next: "upcoming winter hidden", future: "upcoming winter hidden", symbolic: "neurosymbolic unification", logic: "prolog unification",
+        publication: "publication review tga", publish: "publication review tga", published: "publication review tga",
+        preprint: "publication review", arxiv: "publication review", aaai: "publication tga", tga: "publication tga",
+        adrian: "adrian haret hiddenbench", haret: "adrian haret hiddenbench", hidden: "hiddenbench unshared",
+        profile: "hiddenbench unshared", hiddenbench: "hiddenbench",
+        deliberation: "deliberation diversity", diversity: "deliberation mixed",
+        multi: "multi-agent deliberation", agent: "multi-agent deliberation",
+        upcoming: "present haret deliberation", next: "present haret deliberation", future: "present haret deliberation",
+        symbolic: "neurosymbolic unification", logic: "prolog unification",
         optional: "optional on-device", download: "optional on-device",
         /* work */
-        now: "now", current: "now", currently: "now", working: "now", today: "now", latest: "now",
+        now: "present volunteer haret hiddenbench", current: "present volunteer haret", currently: "present volunteer haret",
+        working: "present volunteer haret hiddenbench", today: "present volunteer", latest: "present haret hiddenbench",
         job: "research engineer", company: "industry sharper", industry: "industry sharper", employer: "research",
         startup: "industry sharper", commercial: "industry sharper",
         optimising: "target core memory", constraint: "target core memory", hardware: "target core",
-        security: "intrusion detector", benchmark: "benchmarking harness", accuracy: "measured accuracy",
+        security: "intrusion detector", benchmark: "benchmarking harness", accuracy: "accuracy sample intrusion detector", accurate: "accuracy sample intrusion detector", score: "scoring semantic",
         implemented: "implemented scratch", reliable: "validation gates", output: "validation gates",
-        /* education is the degree plus First Class and the year-1 grades, in that
+        bibtex: "bibtex entries", typescript: "typescript filtering",
+        /* education is the degree plus the International Year One grades, in that
            one entry. Awards and research interests sit under Achievements.
-           BlueDot is the only certificate. */
+           BlueDot is the certificate. ARENA sits with it, as on the CV. */
         study: "education bsc holloway", studying: "education bsc holloway", degree: "education bsc", university: "education holloway",
-        grade: "education average", record: "education average", year: "education average class", class: "education average", graduate: "education", finish: "education", end: "education",
+        grade: "education average diploma", record: "education average diploma", year: "education average diploma", class: "education diploma average holloway bsc", student: "education diploma holloway bsc", graduate: "education", finish: "education", end: "education",
         award: "achievements scholarship", won: "achievements scholarship", honour: "achievements scholarship",
-        module: "education algebra", course: "certificate bluedot", covered: "education",
-        math: "education algebra", school: "education",
-        certificate: "certificate bluedot", certified: "certificate bluedot",
-        studied: "certificate bluedot", training: "certificate bluedot",
+        module: "education methods structures", course: "certificate bluedot arena", covered: "education",
+        math: "education methods structures", algebra: "education methods structures", school: "education",
+        certificate: "certificate bluedot arena", certified: "certificate bluedot",
+        studied: "certificate bluedot arena", training: "certificate bluedot arena",
         /* leadership */
         lead: "leadership president founder", leader: "leadership president founder",
         outside: "leadership president", extracurricular: "leadership president",
@@ -210,7 +221,7 @@
         speak: "toolkit spoken",
         /* projects */
         project: "projects", built: "projects", build: "projects", made: "projects", shipped: "projects", portfolio: "projects",
-        paper: "publication submitted autoformalize", replicate: "replication", replicated: "replication",
+        paper: "author", replicate: "replication superposition", replicated: "replication superposition",
         interpretability: "superposition anthropic", anthropic: "superposition", speech: "whisper spoken",
         imbalanced: "hazard", nasa: "hazard", hackathon: "hackathon",
     };
@@ -559,7 +570,7 @@
     const size = MODEL.sizeMB >= 1000 ? (MODEL.sizeMB / 1000).toFixed(1) + " GB" : MODEL.sizeMB + " MB";
     ui.hint.textContent = remembered
         ? "Already downloaded. It wakes in a few seconds."
-        : "Optional. Downloads a " + (requested ? "" : size + " ") + "model to your browser. One time. Email is faster for hiring.";
+        : "Optional. Downloads a " + (requested ? "" : size + " ") + "model to your browser. One time. Email is faster for a lab.";
 
     /* In a worker when the browser allows it; on the main thread otherwise. */
     const createEngine = async (options) => {

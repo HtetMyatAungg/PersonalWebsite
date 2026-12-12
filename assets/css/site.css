@@ -136,7 +136,7 @@
 /* Until the web font arrives (or if it never does), headings are drawn in a
    system bold, which is wider: 7% wider than the regular display cut and 26%
    wider than the condensed one (both measured). Unadjusted, that wraps the
-   hero onto extra lines and pushes "Hire me" off the first screen. These two
+   hero onto extra lines and pushes "Work with me" off the first screen. These two
    faces shrink the fallback to the web font's width, so nothing wraps and
    nothing moves when the font swaps in. */
 @font-face {
@@ -678,7 +678,7 @@ mark {
     100% { transform: translateY(-3.6em); }
 }
 
-/* --- Spinning "hire me" stamp (hero) -------------------------------------- */
+/* --- Spinning "work with me" stamp (hero) --------------------------------- */
 
 .stamp {
     display: block;
@@ -867,6 +867,8 @@ mark {
 }
 
 .job__points mark { color: var(--ink); font-weight: 600; }
+
+.job__points .text-link { color: var(--ink); }
 
 @media (max-width: 48rem) {
     .job {
@@ -1411,7 +1413,7 @@ mark {
     .talk__inner { grid-template-columns: minmax(0, 1fr); }
 }
 
-/* --- Footer: the closing "Hire me." --------------------------------------- */
+/* --- Footer: the closing "Work with me." ---------------------------------- */
 
 .site-footer {
     --shadow-color: var(--bg);

@@ -1,46 +1,48 @@
 [About]
-- Available · Summer 2027 research internships
+- Available · Summer 2027 research assistantships
 - Htet Myat Aung
 - AI researcher who tests, builds and leads.
-- Second-year Computer Science (AI) at Royal Holloway. First Class.
-- 1 Paper: First author. Submitted to TGA Bridge at AAAI-27.
+- Second-year Computer Science (AI) at Royal Holloway.
+- 1 Paper: First author. Under review at TGA Bridge, AAAI-27.
 - 10 LLMs: Evaluated in my first-author study.
-- 300: Versioned datasets under my automated checks.
+- 300: BibTeX entries parsed for the autoformalization platform.
 - 30+: Applicants for my funded UROP. The only first-year selected.
-- An AI version of me. It runs on your device. Nothing leaves it.
-- Open to Summer 2027 research internships, in academic or industry AI labs. Based in Egham, Surrey, near London. I reply within 24 hours.
+- An optional on-device chat. It runs on your device. Nothing leaves it.
+- Open to Summer 2027 research assistantships, with professors, labs and PIs. Based in Egham, Surrey, near London. I reply within 24 hours.
 - Email: henry.htetmyataung@gmail.com
-[Research: Undergraduate Research Fellow (UROP)]
+[Research: Undergraduate Research Fellow (UROP, Full-time)]
 - DICE Lab, Royal Holloway, with Prof. Kostas Stathis — Jun – Sep 2026 Funded
-- The only first-year selected for the funded UROP. 30+ applied. First author of the resulting report.
-- Found that model tier sets the ceiling on how far an LLM can abstract. Scaffolding decides whether it reaches that ceiling.
-- Causal experiments varied grid size (N = 5, 8, 11). Unguided models memorise example sizes. They do not learn general Prolog rules.
-- The scaffolding effect: a schema in the prompt lifted pass rates from 0% to 100% on all 6 frontier models.
-- Built an open-source pipeline: 10 models, 6 frontier APIs and 4 local via Ollama. 40 configurations × 20 samples per cell. Automated Prolog repair loop.
-- Three-layer scoring: syntax, runtime, semantic F1. Found and fixed a silent evaluator bug. It zeroed every rule-based score.
-[Research: Multi-Agent Hidden Profile Student Researcher]
-- DICE Lab, Royal Holloway, with Adrian Haret (Postdoc) — Winter 2026 Upcoming
-- Collaborating with Adrian Haret (Postdoc) on multi-agent hidden profile research.
-[Research: Volunteer Research Assistant]
-- DICE Lab, Royal Holloway — Mar 2026 – Now Volunteer
-- Built the authoring-to-validation toolchain for an LLM autoformalization benchmark. It spans 300 versioned datasets.
-- Automated syntax and execution checks for the GAMA and LELMA projects.
+- The only first-year selected for the funded UROP, from 30+ applicants. First author of the resulting paper.
+- Showed that model tier sets the ceiling on LLM abstraction. Scaffolding decides whether a model reaches that ceiling.
+- Causal tests varied the example grid size (N = 5, 8, 11). Unguided models memorise sizes, not general rules.
+- Adding a schema to the prompt lifted pass rates from 0% to 100% on all 6 frontier models.
+- Engineered an open-source pipeline that generated and scored 1,560 Prolog programs from 10 LLMs. 6 frontier and 4 local.
+- Added Prolog auto-repair, plus syntax, runtime and semantic-F1 scoring. Fixed a silent bug that zeroed all rule-based scores.
+[Research: Research Assistant (Volunteer)]
+- DICE Lab, Royal Holloway — Mar 2026 – Present Part-time
+- Contributed front-end and back-end TypeScript to an LLM autoformalization research platform.
+- Implemented filtering features and BibTeX parsing for 300 entries.
 [Research: Student Research Software Engineer, ML]
-- ISG Smart Card and IoT Security Centre, Royal Holloway — Oct – Dec 2026 Part-time
-- Built the k-fold cross-validation and benchmarking harness for a published 2026 intrusion detector. It is multi-objective-optimised, with 5 classes, on the ROAD CAN dataset.
-- Measured 98.2% test accuracy, a 9.7 KB model and 1.2 ms latency per sample. Target: one core, tight memory. XGBoost, scikit-learn.
-- Built a FastAPI backend for the demo.
+- ISG Smart Card and IoT Security Centre, Royal Holloway — Sep – Dec 2026 Part-time
+- Implemented the 3-fold cross-validation and benchmarking harness for a published 2026 intrusion detector. It is multi-objective-optimised, with 5 classes, on the ROAD CAN dataset. XGBoost and scikit-learn.
+- Benchmarked for a single-core, memory-constrained target. 98.2% test accuracy, a 9.7 KB model, 1.2 ms per sample.
+- Wrote the FastAPI demo backend.
 [Publication: Do LLMs Autoformalize Rules or Memorise Grids? Testing Agent World Models in Prolog]
-- H. M. Aung, K. Stathis — Submitted TGA Bridge, AAAI-27
+- H. M. Aung, K. Stathis — Under review TGA Bridge, AAAI-27
+[Projects: Model Diversity in Multi-Agent LLM Deliberation]
+- With Dr Adrian Haret, DICE Lab
+- Dec 2026 – Present · HiddenBench
+- Scoping whether mixed-model teams pool unshared information better than single-model ones.
 [Projects: Toy Models of Superposition]
-- Replication · Interpretability
+- Replication · Interpretability · Nov 2026
 - 11+ features in 5 dimensions
-- Replicated the “Demonstrating Superposition” result of Anthropic's paper (Elhage et al., 2022). A ReLU model packs 5 features into 5 hidden dimensions at sparsity 0, and 11+ at sparsity 0.99 and up. A linear model stays at 5. Extended it with a sigmoid activation and a full JAX port.
+- Replicated the “Demonstrating Superposition” result of Anthropic’s Toy Models of Superposition (Elhage et al., 2022). ReLU packs 5 features at sparsity 0, and 11+ at sparsity 0.99 and up, into 5 dimensions, while a linear model stays at 5. A sigmoid reaches 8 features at sparsity 0.9, so packing depends on interference filtering, not sparsity alone.
+- Trained a fresh model per run, 7 sparsities and 3 seeds, after fixing a model-reuse bug. Ported the replication to JAX.
 - PyTorch · JAX
 [Projects: First-Order Unification Engine]
-- Symbolic AI
-- Robinson's unification, from scratch
-- Implemented the algorithm behind Prolog and automated reasoning. Variable bindings, compound-term substitution and occurs-check validation.
+- Symbolic AI · May 2026
+- 16 unit tests pass
+- Implemented first-order unification from scratch. The tests cover mismatches, repeated variables and cross-bindings.
 - Python
 [Projects: Financial Sentiment Classifier]
 - NLP
@@ -63,23 +65,24 @@
 - Spoken-payments LLM agent. Whisper speech recognition. A confirmation gate on every payment.
 - LLM agent · Whisper
 [Background: Leadership]
-- Founder, AI Safety Student Research Group, RHUL — Founded Nov 2026. A weekly group under the AI & Robotics Society. It reads and replicates AI safety papers.
-- President, RHUL AI & Robotics Society — Since Oct 2026. 122 members. Leads RHUL's Cambridge Battlecode team.
+- Founder, AI Safety Student Research Group, RHUL — Nov 2026 – Present. A weekly group under the AI & Robotics Society. It reads and replicates AI safety papers.
+- President, RHUL AI & Robotics Society — Oct 2026 – Present. 122 members. Cambridge Battlecode team lead.
 - Workshops and Dronathon 2027 — Ran Python, Vim and ML workshops for the society. 30 at the Python one. Leading Dronathon 2027 with King's College London.
-- Maths Mentor, RHUL Maths Mentoring Scheme — Selected from hundreds. Mentors 27 students.
+- Maths Mentor, RHUL Maths Mentoring Scheme — Sep 2026 – Present. Selected from hundreds. Mentors 27 students.
 - Student Speaker, Times Higher Education — Panel speaker on study groups. Invited panellist at THE Student Success UK & IE, University of Bath, Nov 2026.
 [Background: Industry]
-- Early Software Engineer, Sharper Logs — Part-time, remote · Mar – Aug 2026
-- Cut 40 hours of manual CRM research per batch to a 30-second LLM pipeline. — Per-company caching cut API calls 20%. Validation gates on every generated message. Per-record error isolation.
+- Software Engineer, Sharper Logs — Part-time, remote · Mar – Aug 2026
+- Cut CRM research on a 34-company batch from 40 hours of manual work to a 30-second LLM pipeline. — Per-company caching cut API calls 20%. Validation gates on every generated message. Per-record error isolation.
 [Background: Education]
-- BSc Computer Science (Artificial Intelligence) — Royal Holloway, University of London · Sep 2025 – Jun 2028 — First Class. Year 1 average 74%. — Linear Algebra 98%. Mathematical Methods 94%.
+- BSc Computer Science (Artificial Intelligence) — Undergraduate student at Royal Holloway, University of London · Sep 2025 – Jun 2028 — International Year One (ISC Diploma). 74% average. — Mathematical Methods 94%. Mathematical Structures 80%.
 [Background: Achievements]
 - ISC Excellence Scholarship — 1 of 10 awarded, from 200 applicants.
 - UKCISA #WeAreInternational Student of the Year Award 2026 — Finalist. Top 5.
 - Auditing MSc seminars, by invitation — Seminars: NVIDIA Research, AI Safety, and Ethics.
-- Research interests — Neurosymbolic AI, LLM evaluation, interpretability.
+- Research interests — Interpretability, neurosymbolic AI, multi-agent LLM systems, LLM evaluation.
 [Background: Certificate]
 - BlueDot Impact Technical AI Safety course — Taken in 2026.
+- ARENA curriculum — Self-study, in progress.
 [Toolkit]
 - ML: PyTorch, JAX, TensorFlow, XGBoost, scikit-learn, NumPy, pandas
 - Research: LLM evaluation, Autoformalization, Tool-use agents, Controlled experiments, Stratified cross-validation, Bootstrap confidence intervals
