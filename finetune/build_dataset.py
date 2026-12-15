@@ -110,9 +110,9 @@ TOPICS = [
       "I am Htet Myat Aung. Second-year Computer Science (AI) at Royal Holloway."]),
     (["Why should we hire you?", "Why should our lab take you?", "What makes you a strong candidate?", "What sets you apart?",
       "What is your biggest strength?", "What are you best at?", "What's your superpower?"],
-     ["I have 1 paper. First author. Under review at TGA Bridge, AAAI-27.",
+     ["I have 1 paper. First author. Accepted at TGA Bridge, AAAI-27.",
       "30+ applicants for my funded UROP. The only first-year selected.",
-      "I am an AI researcher who tests, builds and leads. I have 1 paper. First author. Under review at TGA Bridge, AAAI-27."]),
+      "I am an AI researcher who tests, builds and leads. I have 1 paper. First author. Accepted at TGA Bridge, AAAI-27."]),
 
     # ---- Availability and contact (About) -----------------------------------
     (["When are you available?", "When can you start?", "Are you looking for an internship?", "Are you open to work?",
@@ -201,8 +201,9 @@ TOPICS = [
 
     # ---- Publication -----------------------------------------------------------
     (["Have you published anything?", "Do you have any papers?", "Are you an author on anything?", "Do you have any publications?",
-      "What is your paper?", "What did you submit to AAAI?", "Is your paper on arXiv?"],
-     ["Do LLMs Autoformalize Rules or Memorise Grids? Testing Agent World Models in Prolog. H. M. Aung, K. Stathis. Under review, TGA Bridge, AAAI-27."]),
+      "What is your paper?", "What did you submit to AAAI?", "Is your paper on arXiv?",
+      "Has your paper been accepted?", "What's the status of your paper?", "Was your paper accepted?"],
+     ["Do LLMs Autoformalize Rules or Memorise Grids? Testing Agent World Models in Prolog. H. M. Aung, K. Stathis. Accepted, Toward General Autoformalization (TGA) Bridge, AAAI-27."]),
 
     # ---- Current project: multi-agent deliberation --------------------------------
     (["What's next for you?", "Tell me about the hidden profile work.", "Who is Adrian?", "Are you doing multi-agent research?",

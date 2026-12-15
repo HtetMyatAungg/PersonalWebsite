@@ -3,7 +3,7 @@
 - Htet Myat Aung
 - AI researcher who tests, builds and leads.
 - Second-year Computer Science (AI) at Royal Holloway.
-- 1 Paper: First author. Under review at TGA Bridge, AAAI-27.
+- 1 Paper: First author. Accepted at TGA Bridge, AAAI-27.
 - 10 LLMs: Evaluated in my first-author study.
 - 300: BibTeX entries parsed for the autoformalization platform.
 - 30+: Applicants for my funded UROP. The only first-year selected.
@@ -28,7 +28,7 @@
 - Benchmarked for a single-core, memory-constrained target. 98.2% test accuracy, a 9.7 KB model, 1.2 ms per sample.
 - Wrote the FastAPI demo backend.
 [Publication: Do LLMs Autoformalize Rules or Memorise Grids? Testing Agent World Models in Prolog]
-- H. M. Aung, K. Stathis — Under review TGA Bridge, AAAI-27
+- H. M. Aung, K. Stathis — Accepted, Toward General Autoformalization (TGA) Bridge, AAAI-27.
 [Projects: Model Diversity in Multi-Agent LLM Deliberation]
 - With Dr Adrian Haret, DICE Lab
 - Dec 2026 – Present · HiddenBench

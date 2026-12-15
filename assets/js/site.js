@@ -154,8 +154,8 @@
         /* who he is, and why a lab should take him on: About */
         yourself: "builds available", introduce: "builds available", summarise: "builds available",
         pitch: "builds available", hi: "builds available", hello: "builds available", hey: "builds available",
-        hire: "paper review builds available", strength: "paper review builds", best: "paper review builds",
-        candidate: "paper review builds", superpower: "paper review builds", apart: "paper review builds",
+        hire: "paper accepted builds available", strength: "paper accepted builds", best: "paper accepted builds",
+        candidate: "paper accepted builds", superpower: "paper accepted builds", apart: "paper accepted builds",
         available: "available summer assistantship", start: "available summer assistantship", free: "available summer assistantship", open: "available summer assistantship",
         internship: "available summer assistantship 2027", internships: "available summer assistantship 2027",
         assistantship: "available summer assistantship open", assistantships: "available summer assistantship open",
@@ -179,8 +179,10 @@
         designed: "pipeline", improve: "schema lifted", competitive: "selected applied", author: "author paper",
         bug: "bug fixed", mistake: "bug fixed",
         generalise: "memorise unguided ceiling scaffolding", generalize: "memorise unguided ceiling scaffolding",
-        publication: "publication review tga", publish: "publication review tga", published: "publication review tga",
-        preprint: "publication review", arxiv: "publication review", aaai: "publication tga", tga: "publication tga",
+        publication: "publication accepted tga", publish: "publication accepted tga", published: "publication accepted tga",
+        preprint: "publication accepted", arxiv: "publication accepted", aaai: "publication tga", tga: "publication tga",
+        accepted: "accepted publication tga", acceptance: "accepted publication tga",
+        review: "accepted publication tga",
         adrian: "adrian haret hiddenbench", haret: "adrian haret hiddenbench", hidden: "hiddenbench unshared",
         profile: "hiddenbench unshared", hiddenbench: "hiddenbench",
         deliberation: "deliberation diversity", diversity: "deliberation mixed",
@@ -221,7 +223,7 @@
         speak: "toolkit spoken",
         /* projects */
         project: "projects", built: "projects", build: "projects", made: "projects", shipped: "projects", portfolio: "projects",
-        paper: "author", replicate: "replication superposition", replicated: "replication superposition",
+        paper: "author publication accepted", replicate: "replication superposition", replicated: "replication superposition",
         interpretability: "superposition anthropic", anthropic: "superposition", speech: "whisper spoken",
         imbalanced: "hazard", nasa: "hazard", hackathon: "hackathon",
     };
