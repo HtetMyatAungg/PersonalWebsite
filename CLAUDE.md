@@ -92,7 +92,7 @@ CNAME, .nojekyll        Custom domain; stops Pages running Jekyll. Keep both.
    with "measures." the pitch wraps to two lines at 1280px and pushes Work with me
    off a 1280×600 screen. Measured.
 3. **Proof strip:** four numbers that count up: `1` paper (first author,
-   under review at TGA Bridge, AAAI-27), `10 LLMs` evaluated, `300` BibTeX
+   accepted at TGA Bridge, AAAI-27), `10 LLMs` evaluated, `300` BibTeX
    entries parsed, `30+` (UROP applicants; the only first-year selected).
 4. **Ticker:** decorative skills marquee (`aria-hidden`).
 5. **01 Research** (`#work`): three `.job` rows in the CV's order: UROP
@@ -100,8 +100,9 @@ CNAME, .nojekyll        Custom domain; stops Pages running Jekyll. Keep both.
    ISG Smart Card and IoT Security Centre (Sep – Dec 2026). Source order is
    role, org, dates, points.
 6. **02 Publication** (`#publication`): LARP, as a `.job` row with no points
-   (title, author, venue). Keep the heading one word: "Publications" is 1px
-   too wide at 320px.
+   (title, author, venue). Venue line: Accepted, Toward General
+   Autoformalization (TGA) Bridge, AAAI-27. Keep the heading one word:
+   "Publications" is 1px too wide at 320px.
 7. **03 Projects:** seven `.project` cards in two columns. First is the
    current one, Model Diversity in Multi-Agent LLM Deliberation (Dr Adrian
    Haret, Dec 2026 – Present, HiddenBench), which has no repo link. Then
