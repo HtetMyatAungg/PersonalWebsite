@@ -69,23 +69,24 @@
 - President, RHUL AI & Robotics Society — Oct 2026 – Present. 122 members. Cambridge Battlecode team lead.
 - Workshops and Dronathon 2027 — Ran Python, Vim and ML workshops for the society. 30 at the Python one. Leading Dronathon 2027 with King's College London.
 - Maths Mentor, RHUL Maths Mentoring Scheme — Sep 2026 – Present. Selected from hundreds. Mentors 27 students.
-- Student Speaker, Times Higher Education — Panel speaker on study groups. Invited panellist at THE Student Success UK & IE, University of Bath, Nov 2026.
+- Volunteer Lab Assistant, CS2850 Operating Systems — Oct 2026 – Nov 2026. 5 undergraduate lab sessions.
+- Panel Speaker, Times Higher Education — Student Success UK & IE conference, University of Bath, Nov 2026. On study groups.
 [Background: Industry]
 - Software Engineer, Sharper Logs — Part-time, remote · Mar – Aug 2026
 - Cut CRM research on a 34-company batch from 40 hours of manual work to a 30-second LLM pipeline. — Per-company caching cut API calls 20%. Validation gates on every generated message. Per-record error isolation.
 [Background: Education]
-- BSc Computer Science (Artificial Intelligence) — Undergraduate student at Royal Holloway, University of London · Sep 2025 – Jun 2028 — International Year One (ISC Diploma). 74% average. — Mathematical Methods 94%. Mathematical Structures 80%.
+- BSc Computer Science (Artificial Intelligence) — Undergraduate student at Royal Holloway, University of London · Sep 2025 – Jun 2028 — First Year (International Year One). First Class (74%). — Mathematical Methods 94%. Mathematical Structures 80%.
 [Background: Achievements]
-- ISC Excellence Scholarship — 1 of 10 awarded, from 200 applicants.
+- Excellence Scholarship — 1 of 10 awarded, from 200 applicants.
 - UKCISA #WeAreInternational Student of the Year Award 2026 — Finalist. Top 5.
-- Auditing MSc seminars, by invitation — Seminars: NVIDIA Research, AI Safety, and Ethics.
+- Master's-level Advanced Studies seminars — Invited to audit the department's seminars since Oct 2026. NVIDIA Research, AI Safety, and Ethics.
 - Research interests — Interpretability, neurosymbolic AI, multi-agent LLM systems, LLM evaluation.
 [Background: Certificate]
 - BlueDot Impact Technical AI Safety course — Taken in 2026.
 - ARENA curriculum — Self-study, in progress.
 [Toolkit]
-- ML: PyTorch, JAX, TensorFlow, XGBoost, scikit-learn, NumPy, pandas
-- Research: LLM evaluation, Autoformalization, Tool-use agents, Controlled experiments, Stratified cross-validation, Bootstrap confidence intervals
+- ML: PyTorch, JAX, TensorFlow, XGBoost, scikit-learn, NumPy, pandas, Ollama
+- Research: LLM evaluation, Autoformalization, Replication studies, Tool-use agents, Controlled experiments, Stratified cross-validation, Bootstrap confidence intervals
 - Languages: Python, Prolog, Java, C, TypeScript, SQL
-- Engineering: FastAPI, Docker, Git, Linux, CI/CD, TDD, Ollama, Claude API, Whisper
+- Engineering: FastAPI, Docker, Git, Linux, CI/CD, TDD, Claude API, Whisper
 - Spoken: English - fluent, Burmese - native, Chinese - conversational, Japanese - conversational
