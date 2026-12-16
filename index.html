@@ -181,12 +181,12 @@
                             <p class="job__org">DICE Lab, Royal Holloway, with Prof. Kostas Stathis</p>
                             <p class="job__when">Jun – Sep 2026 <span>Funded</span></p>
                             <ul class="job__points">
-                                <li>The only first-year selected for the funded UROP, from 30+ applicants. First author of the resulting paper.</li>
-                                <li>Showed that <mark>model tier sets the ceiling</mark> on LLM abstraction. Scaffolding decides whether a model reaches that ceiling.</li>
-                                <li>Causal tests varied the example grid size (N = 5, 8, 11). Unguided models memorise sizes, not general rules.</li>
-                                <li>Adding a schema to the prompt lifted pass rates from <mark>0% to 100%</mark> on all 6 frontier models.</li>
-                                <li>Engineered an open-source pipeline that generated and scored 1,560 Prolog programs from 10 LLMs. 6 frontier and 4 local. <a class="text-link" href="https://github.com/HtetMyatAungg/vacuumworld/tree/main/UROP/pipeline" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a></li>
-                                <li>Added Prolog auto-repair, plus syntax, runtime and semantic-F1 scoring. Fixed a silent bug that zeroed all rule-based scores.</li>
+                                <li>Showed <mark>model tier sets the ceiling</mark> on LLM abstraction, while scaffolding decides whether a model reaches that ceiling.</li>
+                                <li>Lifted pass rates from <mark>0% to 100%</mark> on all 6 frontier models by adding a schema to the prompt.</li>
+                                <li>Causal tests varying the example grid size (N = 5, 8, 11) showed unguided models memorise sizes, not general rules.</li>
+                                <li>Engineered an open-source pipeline that generated and scored 1,560 Prolog programs from 10 LLMs (6 frontier, 4 local). <a class="text-link" href="https://github.com/HtetMyatAungg/vacuumworld/tree/main/UROP/pipeline" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a></li>
+                                <li>Added Prolog auto-repair and syntax/runtime/semantic-F1 scoring; fixed a silent bug that zeroed all rule-based scores.</li>
+                                <li>Only first-year selected for the funded UROP from 30+ applicants; first author of the resulting paper (below).</li>
                             </ul>
                         </li>
 
@@ -195,8 +195,7 @@
                             <p class="job__org">DICE Lab, Royal Holloway</p>
                             <p class="job__when">Mar 2026 – Present <span>Part-time</span></p>
                             <ul class="job__points">
-                                <li>Contributed front-end and back-end TypeScript to an LLM autoformalization research platform.</li>
-                                <li>Implemented filtering features and BibTeX parsing for <mark>300 entries</mark>.</li>
+                                <li>Contributed front-end and back-end TypeScript functionality to an LLM autoformalization research platform, implementing filtering features and BibTeX parsing for <mark>300 entries</mark>.</li>
                             </ul>
                         </li>
 
@@ -205,9 +204,8 @@
                             <p class="job__org">ISG Smart Card and IoT Security Centre, Royal Holloway</p>
                             <p class="job__when">Sep – Dec 2026 <span>Part-time</span></p>
                             <ul class="job__points">
-                                <li>Implemented the <mark>3-fold cross-validation and benchmarking harness</mark> for a published 2026 intrusion detector. It is multi-objective-optimised, with 5 classes, on the ROAD CAN dataset. XGBoost and scikit-learn.</li>
-                                <li>Benchmarked for a single-core, memory-constrained target. 98.2% test accuracy, a 9.7 KB model, 1.2 ms per sample.</li>
-                                <li>Wrote the FastAPI demo backend.</li>
+                                <li>Implemented the <mark>3-fold cross-validation and benchmarking harness</mark> for a published 2026 multi-objective-optimised 5-class intrusion detector on the ROAD CAN dataset (XGBoost, scikit-learn); wrote the FastAPI demo backend.</li>
+                                <li>Benchmarked for a single-core, memory-constrained target: 98.2% test accuracy, 9.7 KB model, 1.2 ms per sample.</li>
                             </ul>
                         </li>
                     </ol>
@@ -245,15 +243,16 @@
                             <h3>Model Diversity in Multi-Agent LLM Deliberation</h3>
                             <p class="project__kicker">With Dr Adrian Haret, DICE Lab</p>
                             <p class="project__metric">Dec 2026 – Present · <mark>HiddenBench</mark></p>
-                            <p class="project__body">Scoping whether mixed-model teams pool unshared information better than single-model ones.</p>
+                            <p class="project__body">Scoping whether mixed-model teams pool unshared information better than single-model ones (HiddenBench).</p>
                         </article>
 
                         <article class="project reveal" data-reveal-delay="80">
                             <h3>Toy Models of Superposition</h3>
                             <p class="project__kicker">Replication · Interpretability · Nov 2026</p>
                             <p class="project__metric"><mark>11+ features</mark> in 5 dimensions</p>
-                            <p class="project__body">Replicated the “Demonstrating Superposition” result of Anthropic’s Toy Models of Superposition (Elhage et al., 2022). ReLU packs 5 features at sparsity 0, and 11+ at sparsity 0.99 and up, into 5 dimensions, while a linear model stays at 5. A sigmoid reaches 8 features at sparsity 0.9, so packing depends on interference filtering, not sparsity alone.</p>
-                            <p class="project__body">Trained a fresh model per run, 7 sparsities and 3 seeds, after fixing a model-reuse bug. Ported the replication to JAX.</p>
+                            <p class="project__body">Replicated the “Demonstrating Superposition” result of Anthropic’s Toy Models of Superposition (Elhage et al., 2022): ReLU packs 5 features at feature sparsity S = 0 up to 11+ at S ≥ 0.99 into 5 dimensions, while a linear model stays at 5.</p>
+                            <p class="project__body">Tested a sigmoid activation (up to 8 features at S = 0.9): packing depends on interference filtering, not sparsity alone.</p>
+                            <p class="project__body">Trained a fresh model per run (7 sparsities, 3 seeds) after fixing a model-reuse bug; ported the replication to JAX.</p>
                             <p class="project__stack">PyTorch · JAX</p>
                             <div class="project__links">
                                 <a class="text-link" href="https://github.com/HtetMyatAungg/Toy-Model-Superposition-Replication" target="_blank" rel="noopener">Source <span aria-hidden="true">↗</span></a>
@@ -264,7 +263,7 @@
                             <h3>First-Order Unification Engine</h3>
                             <p class="project__kicker">Symbolic AI · May 2026</p>
                             <p class="project__metric"><mark>16 unit tests</mark> pass</p>
-                            <p class="project__body">Implemented first-order unification from scratch. The tests cover mismatches, repeated variables and cross-bindings.</p>
+                            <p class="project__body">Implemented first-order unification from scratch; all 16 unit tests pass (mismatches, repeated variables, cross-bindings).</p>
                             <p class="project__stack">Python</p>
                             <div class="project__links">
                                 <a class="text-link" href="https://github.com/HtetMyatAungg/Unification-Algorithm" target="_blank" rel="noopener">Source <span aria-hidden="true">↗</span></a>
@@ -332,28 +331,28 @@
                             <h3 class="list-title" id="leadership">Leadership</h3>
                             <ul class="facts">
                                 <li>
-                                    <p class="facts__head">Founder, AI Safety Student Research Group, RHUL</p>
+                                    <p class="facts__head">President, RHUL AI &amp; Robotics Society</p>
+                                    <p class="facts__sub">Oct 2026 – Present: 122 members; Cambridge Battlecode team lead.</p>
+                                </li>
+                                <li>
+                                    <p class="facts__head">Founder, AI Safety Student Research Group</p>
                                     <p class="facts__sub">Nov 2026 – Present. A weekly group under the AI &amp; Robotics Society. It reads and replicates AI safety papers.</p>
                                 </li>
                                 <li>
-                                    <p class="facts__head">President, RHUL AI &amp; Robotics Society</p>
-                                    <p class="facts__sub">Oct 2026 – Present. 122 members. Cambridge Battlecode team lead.</p>
+                                    <p class="facts__head">Maths Mentor</p>
+                                    <p class="facts__sub">Sep 2026 – Present: 27 students. Selected from hundreds.</p>
+                                </li>
+                                <li>
+                                    <p class="facts__head">Volunteer Lab Assistant, CS2850 Operating Systems</p>
+                                    <p class="facts__sub">Oct 2026 – Nov 2026: 5 undergraduate lab sessions.</p>
+                                </li>
+                                <li>
+                                    <p class="facts__head">Panel Speaker, Times Higher Education Student Success UK&amp;IE conference, University of Bath</p>
+                                    <p class="facts__sub">Nov 2026. On study groups.</p>
                                 </li>
                                 <li>
                                     <p class="facts__head">Workshops and Dronathon 2027</p>
                                     <p class="facts__sub">Ran Python, Vim and ML workshops for the society. 30 at the Python one. Leading Dronathon 2027 with King's College London.</p>
-                                </li>
-                                <li>
-                                    <p class="facts__head">Maths Mentor, RHUL Maths Mentoring Scheme</p>
-                                    <p class="facts__sub">Sep 2026 – Present. Selected from hundreds. Mentors 27 students.</p>
-                                </li>
-                                <li>
-                                    <p class="facts__head">Volunteer Lab Assistant, CS2850 Operating Systems</p>
-                                    <p class="facts__sub">Oct 2026 – Nov 2026. 5 undergraduate lab sessions.</p>
-                                </li>
-                                <li>
-                                    <p class="facts__head">Panel Speaker, Times Higher Education</p>
-                                    <p class="facts__sub">Student Success UK &amp; IE conference, University of Bath, Nov 2026. On study groups.</p>
                                 </li>
                             </ul>
 
@@ -364,8 +363,10 @@
                                     <p class="facts__sub">Part-time, remote · Mar – Aug 2026</p>
                                 </li>
                                 <li>
-                                    <p class="facts__head">Cut CRM research on a 34-company batch from 40 hours of manual work to a <mark>30-second LLM pipeline</mark>.</p>
-                                    <p class="facts__sub">Per-company caching cut API calls 20%. Validation gates on every generated message. Per-record error isolation.</p>
+                                    <p class="facts__head">Built an LLM pipeline that cut CRM research on a 34-company batch from 40 hours of manual work to <mark>30 seconds</mark>.</p>
+                                </li>
+                                <li>
+                                    <p class="facts__head">Cut API calls 20% via per-company caching, with validation gates on every message and per-record error isolation.</p>
                                 </li>
                             </ul>
                         </div>

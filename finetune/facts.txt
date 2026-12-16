@@ -12,37 +12,36 @@
 - Email: henry.htetmyataung@gmail.com
 [Research: Undergraduate Research Fellow (UROP, Full-time)]
 - DICE Lab, Royal Holloway, with Prof. Kostas Stathis — Jun – Sep 2026 Funded
-- The only first-year selected for the funded UROP, from 30+ applicants. First author of the resulting paper.
-- Showed that model tier sets the ceiling on LLM abstraction. Scaffolding decides whether a model reaches that ceiling.
-- Causal tests varied the example grid size (N = 5, 8, 11). Unguided models memorise sizes, not general rules.
-- Adding a schema to the prompt lifted pass rates from 0% to 100% on all 6 frontier models.
-- Engineered an open-source pipeline that generated and scored 1,560 Prolog programs from 10 LLMs. 6 frontier and 4 local.
-- Added Prolog auto-repair, plus syntax, runtime and semantic-F1 scoring. Fixed a silent bug that zeroed all rule-based scores.
+- Showed model tier sets the ceiling on LLM abstraction, while scaffolding decides whether a model reaches that ceiling.
+- Lifted pass rates from 0% to 100% on all 6 frontier models by adding a schema to the prompt.
+- Causal tests varying the example grid size (N = 5, 8, 11) showed unguided models memorise sizes, not general rules.
+- Engineered an open-source pipeline that generated and scored 1,560 Prolog programs from 10 LLMs (6 frontier, 4 local).
+- Added Prolog auto-repair and syntax/runtime/semantic-F1 scoring; fixed a silent bug that zeroed all rule-based scores.
+- Only first-year selected for the funded UROP from 30+ applicants; first author of the resulting paper (below).
 [Research: Research Assistant (Volunteer)]
 - DICE Lab, Royal Holloway — Mar 2026 – Present Part-time
-- Contributed front-end and back-end TypeScript to an LLM autoformalization research platform.
-- Implemented filtering features and BibTeX parsing for 300 entries.
+- Contributed front-end and back-end TypeScript functionality to an LLM autoformalization research platform, implementing filtering features and BibTeX parsing for 300 entries.
 [Research: Student Research Software Engineer, ML]
 - ISG Smart Card and IoT Security Centre, Royal Holloway — Sep – Dec 2026 Part-time
-- Implemented the 3-fold cross-validation and benchmarking harness for a published 2026 intrusion detector. It is multi-objective-optimised, with 5 classes, on the ROAD CAN dataset. XGBoost and scikit-learn.
-- Benchmarked for a single-core, memory-constrained target. 98.2% test accuracy, a 9.7 KB model, 1.2 ms per sample.
-- Wrote the FastAPI demo backend.
+- Implemented the 3-fold cross-validation and benchmarking harness for a published 2026 multi-objective-optimised 5-class intrusion detector on the ROAD CAN dataset (XGBoost, scikit-learn); wrote the FastAPI demo backend.
+- Benchmarked for a single-core, memory-constrained target: 98.2% test accuracy, 9.7 KB model, 1.2 ms per sample.
 [Publication: Do LLMs Autoformalize Rules or Memorise Grids? Testing Agent World Models in Prolog]
 - H. M. Aung, K. Stathis — Accepted, Toward General Autoformalization (TGA) Bridge, AAAI-27.
 [Projects: Model Diversity in Multi-Agent LLM Deliberation]
 - With Dr Adrian Haret, DICE Lab
 - Dec 2026 – Present · HiddenBench
-- Scoping whether mixed-model teams pool unshared information better than single-model ones.
+- Scoping whether mixed-model teams pool unshared information better than single-model ones (HiddenBench).
 [Projects: Toy Models of Superposition]
 - Replication · Interpretability · Nov 2026
 - 11+ features in 5 dimensions
-- Replicated the “Demonstrating Superposition” result of Anthropic’s Toy Models of Superposition (Elhage et al., 2022). ReLU packs 5 features at sparsity 0, and 11+ at sparsity 0.99 and up, into 5 dimensions, while a linear model stays at 5. A sigmoid reaches 8 features at sparsity 0.9, so packing depends on interference filtering, not sparsity alone.
-- Trained a fresh model per run, 7 sparsities and 3 seeds, after fixing a model-reuse bug. Ported the replication to JAX.
+- Replicated the “Demonstrating Superposition” result of Anthropic’s Toy Models of Superposition (Elhage et al., 2022): ReLU packs 5 features at feature sparsity S = 0 up to 11+ at S ≥ 0.99 into 5 dimensions, while a linear model stays at 5.
+- Tested a sigmoid activation (up to 8 features at S = 0.9): packing depends on interference filtering, not sparsity alone.
+- Trained a fresh model per run (7 sparsities, 3 seeds) after fixing a model-reuse bug; ported the replication to JAX.
 - PyTorch · JAX
 [Projects: First-Order Unification Engine]
 - Symbolic AI · May 2026
 - 16 unit tests pass
-- Implemented first-order unification from scratch. The tests cover mismatches, repeated variables and cross-bindings.
+- Implemented first-order unification from scratch; all 16 unit tests pass (mismatches, repeated variables, cross-bindings).
 - Python
 [Projects: Financial Sentiment Classifier]
 - NLP
@@ -65,15 +64,16 @@
 - Spoken-payments LLM agent. Whisper speech recognition. A confirmation gate on every payment.
 - LLM agent · Whisper
 [Background: Leadership]
-- Founder, AI Safety Student Research Group, RHUL — Nov 2026 – Present. A weekly group under the AI & Robotics Society. It reads and replicates AI safety papers.
-- President, RHUL AI & Robotics Society — Oct 2026 – Present. 122 members. Cambridge Battlecode team lead.
+- President, RHUL AI & Robotics Society — Oct 2026 – Present: 122 members; Cambridge Battlecode team lead.
+- Founder, AI Safety Student Research Group — Nov 2026 – Present. A weekly group under the AI & Robotics Society. It reads and replicates AI safety papers.
+- Maths Mentor — Sep 2026 – Present: 27 students. Selected from hundreds.
+- Volunteer Lab Assistant, CS2850 Operating Systems — Oct 2026 – Nov 2026: 5 undergraduate lab sessions.
+- Panel Speaker, Times Higher Education Student Success UK&IE conference, University of Bath — Nov 2026. On study groups.
 - Workshops and Dronathon 2027 — Ran Python, Vim and ML workshops for the society. 30 at the Python one. Leading Dronathon 2027 with King's College London.
-- Maths Mentor, RHUL Maths Mentoring Scheme — Sep 2026 – Present. Selected from hundreds. Mentors 27 students.
-- Volunteer Lab Assistant, CS2850 Operating Systems — Oct 2026 – Nov 2026. 5 undergraduate lab sessions.
-- Panel Speaker, Times Higher Education — Student Success UK & IE conference, University of Bath, Nov 2026. On study groups.
 [Background: Industry]
 - Software Engineer, Sharper Logs — Part-time, remote · Mar – Aug 2026
-- Cut CRM research on a 34-company batch from 40 hours of manual work to a 30-second LLM pipeline. — Per-company caching cut API calls 20%. Validation gates on every generated message. Per-record error isolation.
+- Built an LLM pipeline that cut CRM research on a 34-company batch from 40 hours of manual work to 30 seconds.
+- Cut API calls 20% via per-company caching, with validation gates on every message and per-record error isolation.
 [Background: Education]
 - BSc Computer Science (Artificial Intelligence) — Undergraduate student at Royal Holloway, University of London · Sep 2025 – Jun 2028 — First Year (International Year One). First Class (74%). — Mathematical Methods 94%. Mathematical Structures 80%.
 [Background: Achievements]
