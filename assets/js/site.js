@@ -178,7 +178,7 @@
         test: "causal tests pipeline", tested: "causal tests pipeline", experiment: "causal tests pipeline",
         designed: "pipeline", improve: "schema lifted", competitive: "selected applied", author: "author paper",
         bug: "bug fixed", mistake: "bug fixed",
-        generalise: "memorise unguided ceiling scaffolding", generalize: "memorise unguided ceiling scaffolding",
+        generalise: "memorise unguided ceiling scaffolding research", generalize: "memorise unguided ceiling scaffolding research",
         publication: "publication accepted tga", publish: "publication accepted tga", published: "publication accepted tga",
         preprint: "publication accepted", arxiv: "publication accepted", aaai: "publication tga", tga: "publication tga",
         accepted: "accepted publication tga", acceptance: "accepted publication tga",
@@ -216,6 +216,7 @@
         team: "leadership battlecode", teamwork: "leadership battlecode", player: "leadership battlecode",
         society: "leadership president", club: "leadership president",
         teach: "leadership workshop lab", taught: "leadership workshop lab", teaching: "leadership workshop lab", explain: "leadership workshop",
+        mentoring: "mentor students", scheme: "mentor students",
         lab: "leadership lab operating sessions", operating: "operating systems",
         speaking: "leadership speaker", confident: "leadership speaker",
         /* toolkit */

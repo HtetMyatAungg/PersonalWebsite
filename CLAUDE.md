@@ -99,7 +99,8 @@ CNAME, .nojekyll        Custom domain; stops Pages running Jekyll. Keep both.
 5. **01 Research** (`#work`): three `.job` rows in the CV's order: UROP
    (full-time, with the pipeline code link), Volunteer Research Assistant,
    ISG Smart Card and IoT Security Centre (Sep – Dec 2026). Source order is
-   role, org, dates, points.
+   role, org, dates, points. The bullet text matches the CV's sentences and
+   order. The UROP code link sits on the pipeline bullet.
 6. **02 Publication** (`#publication`): LARP, as a `.job` row with no points
    (title, author, venue). Venue line: Accepted, Toward General
    Autoformalization (TGA) Bridge, AAAI-27. Keep the heading one word:
