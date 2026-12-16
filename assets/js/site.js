@@ -199,11 +199,12 @@
         security: "intrusion detector", benchmark: "benchmarking harness", accuracy: "accuracy sample intrusion detector", accurate: "accuracy sample intrusion detector", score: "scoring semantic",
         implemented: "implemented scratch", reliable: "validation gates", output: "validation gates",
         bibtex: "bibtex entries", typescript: "typescript filtering",
-        /* education is the degree plus the International Year One grades, in that
-           one entry. Awards and research interests sit under Achievements.
-           BlueDot is the certificate. ARENA sits with it, as on the CV. */
+        /* education is the degree plus the First Year (International Year One)
+           result, in that one entry. Awards and research interests sit under
+           Achievements. BlueDot is the certificate. ARENA sits with it, as on the CV. */
         study: "education bsc holloway", studying: "education bsc holloway", degree: "education bsc", university: "education holloway",
-        grade: "education average diploma", record: "education average diploma", year: "education average diploma", class: "education diploma average holloway bsc", student: "education diploma holloway bsc", graduate: "education", finish: "education", end: "education",
+        grade: "education first class", record: "education first class", year: "education first year international class", class: "education first class holloway", student: "education holloway bsc", graduate: "education", finish: "education", end: "education",
+        average: "education first class", msc: "master seminar advanced", masters: "master seminar advanced",
         award: "achievements scholarship", won: "achievements scholarship", honour: "achievements scholarship",
         module: "education methods structures", course: "certificate bluedot arena", covered: "education",
         math: "education methods structures", algebra: "education methods structures", school: "education",
@@ -214,12 +215,13 @@
         outside: "leadership president", extracurricular: "leadership president",
         team: "leadership battlecode", teamwork: "leadership battlecode", player: "leadership battlecode",
         society: "leadership president", club: "leadership president",
-        teach: "leadership workshop", taught: "leadership workshop", teaching: "leadership workshop", explain: "leadership workshop",
+        teach: "leadership workshop lab", taught: "leadership workshop lab", teaching: "leadership workshop lab", explain: "leadership workshop",
+        lab: "leadership lab operating sessions", operating: "operating systems",
         speaking: "leadership speaker", confident: "leadership speaker",
         /* toolkit */
         skill: "toolkit", stack: "toolkit", tech: "toolkit", technology: "toolkit", tool: "toolkit",
         language: "toolkit", know: "toolkit", familiar: "toolkit", used: "toolkit", comfortable: "toolkit",
-        programming: "toolkit", coding: "toolkit", framework: "toolkit", method: "toolkit", evaluate: "toolkit evaluation",
+        programming: "toolkit", coding: "toolkit", framework: "toolkit", method: "toolkit replication evaluation", evaluate: "toolkit evaluation",
         speak: "toolkit spoken",
         /* projects */
         project: "projects", built: "projects", build: "projects", made: "projects", shipped: "projects", portfolio: "projects",

@@ -29,10 +29,11 @@ industry work is secondary.
   new CV reworded or corrected a fact, the page follows it. Some items come
   from the previous CV and are kept because they are still true: the
   Financial Sentiment, NEO and Sentinel projects, the leadership details
-  (workshops, Dronathon, THE speaker, "selected from hundreds"), and "Top 5"
-  for UKCISA. **MyanPay** is on the page because the owner asked for it.
-  The owner wrote the MSc-seminars line directly. Add nothing that is not
-  on a CV or stated by the owner.
+  (workshops, Dronathon, the study-groups detail on the THE panel, "selected
+  from hundreds"), and "Top 5" for UKCISA. **MyanPay** is on the page
+  because the owner asked for it. The seminar topics (NVIDIA Research, AI
+  Safety, and Ethics) were written by the owner and stay beside the CV's
+  Advanced Studies line. Add nothing that is not on a CV or stated by the owner.
 - **MyanLearn is gone, on purpose.** The owner stopped it. Do not bring back
   the project or the "18+ countries" figure.
 - **The page is dynamic.** Motion is part of the brief (see *Motion*). All of
@@ -112,16 +113,22 @@ CNAME, .nojekyll        Custom domain; stops Pages running Jekyll. Keep both.
 8. **04 Background:** Leadership (`#leadership`), then Industry (Sharper Logs)
    | Education (`#education`), Achievements (`#achievements`), Certificate
    (`#certificate`). `.facts` lists in a `.split`. Education is the Royal
-   Holloway degree, with the International Year One (ISC Diploma) grades
-   inside that one entry. The scholarship, the UKCISA award, the invited
-   MSc seminars and research interests are Achievements. None of those rows
-   are leadership roles. Leadership keeps the extra true details from the
-   previous CV (workshops, Dronathon, THE speaker, "selected from hundreds"),
-   with the dates the Dec 2026 CV states. BlueDot is the certificate; ARENA
-   (self-study, in progress) sits under the same heading, as on the CV.
+   Holloway degree, with the First Year (International Year One) result
+   inside that one entry: First Class (74%), Mathematical Methods 94%,
+   Mathematical Structures 80%. The Excellence Scholarship, the UKCISA
+   award, the invited Master's-level Advanced Studies seminars and research
+   interests are Achievements. None of those rows are leadership roles.
+   Leadership keeps the extra true details from the previous CV (workshops,
+   Dronathon, "on study groups", "selected from hundreds"), with the dates
+   the Dec 2026 CV states, and adds Volunteer Lab Assistant, CS2850
+   Operating Systems (Oct – Nov 2026, 5 lab sessions). The THE line is
+   Panel Speaker at the Student Success UK & IE conference, University of
+   Bath (Nov 2026). BlueDot is the certificate; ARENA (self-study, in
+   progress) sits under the same heading, as on the CV.
    These lists are not in the header nav.
-9. **05 Toolkit:** `.skill-group` rows of `.tag`s: ML, Research, Languages,
-   Engineering (the CV's groups, plus the methods from the previous CV), Spoken.
+9. **05 Toolkit:** `.skill-group` rows of `.tag`s: ML (Ollama sits here, as
+   on the CV), Research (the CV's methods, including replication studies,
+   plus the methods from the previous CV), Languages, Engineering, Spoken.
 10. **Talk to me** (`#talk`): intro + the `.chat` panel.
 11. **Footer** (`#hire`, black): giant "Work with me.", email button, copy button, links. The id stays `#hire` so old `/contact` links still land here.
 
@@ -473,8 +480,8 @@ needs `localhost` or HTTPS. Before pushing:
 - The word "first" in a question can pull in the First-Order Unification
   Engine card (its heading words count triple). "Which project should I look
   at first?" gets that card. `ALSO` maps `year` and `class` to Education so
-  "first year" still lands on the ISC Diploma grades. The page does not say
-  First Class.
+  "first year" still lands on the First Year grades. The page says First
+  Class (74%).
 - The research rewrite (Nov 2026) was not tested with the live model: it was
   not cached on the test browser. Topic routing and the answer check were
   tested. Run the *Checks* list in Chrome before pushing.
