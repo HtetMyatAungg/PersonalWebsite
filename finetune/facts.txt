@@ -1,5 +1,5 @@
 [About]
-- Available · Summer 2027 research assistantships
+- Available · Summer 2027 research internships / assistantships
 - Htet Myat Aung
 - AI researcher who tests, builds and leads.
 - Second-year Computer Science (AI) at Royal Holloway.
@@ -8,7 +8,7 @@
 - 300: BibTeX entries parsed for the autoformalization platform.
 - 30+: Applicants for my funded UROP. The only first-year selected.
 - An optional on-device chat. It runs on your device. Nothing leaves it.
-- Open to Summer 2027 research assistantships, with professors, labs and PIs. Based in Egham, Surrey, near London. I reply within 24 hours.
+- Open to Summer 2027 research internships or assistantships, with professors, labs and PIs. Based in Egham, Surrey, near London. I reply within 24 hours.
 - Email: henry.htetmyataung@gmail.com
 [Research: Undergraduate Research Fellow (UROP, Full-time)]
 - DICE Lab, Royal Holloway, with Prof. Kostas Stathis — Jun – Sep 2026 Funded

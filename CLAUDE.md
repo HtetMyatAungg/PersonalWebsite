@@ -7,8 +7,8 @@ minute.
 
 **The site has one job: make a visitor want to take Htet on.** Every decision
 below serves that. **The audience is professors, labs and PIs:** the page
-sells him for Summer 2027 research assistantships (owner's decision, Dec
-2026; previously framed as research internships). Lead with research;
+sells him for Summer 2027 research internships or assistantships (owner's
+decision, Dec 2026). Lead with research;
 industry work is secondary.
 
 ## Standing decisions — do not undo without being asked
@@ -84,7 +84,7 @@ CNAME, .nojekyll        Custom domain; stops Pages running Jekyll. Keep both.
    those links sit in a Menu disclosure. Black **Work with me** button (mailto).
    A thin progress line tracks scroll. `site.js` sets `aria-current` on the
    section under the header and clears it from Background downward.
-2. **Hero:** pill ("Available · Summer 2027 research assistantships") → name →
+2. **Hero:** pill ("Available · Summer 2027 research internships / assistantships") → name →
    "AI researcher who *tests. / builds. / leads.*" (rolling word) → one line
    of context → **Work with me**, LinkedIn (new tab),
    CV. Portrait on a yellow offset
