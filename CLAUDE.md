@@ -93,8 +93,9 @@ CNAME, .nojekyll        Custom domain; stops Pages running Jekyll. Keep both.
    with "measures." the pitch wraps to two lines at 1280px and pushes Work with me
    off a 1280×600 screen. Measured.
 3. **Proof strip:** four numbers that count up: `1` paper (first author,
-   accepted at TGA Bridge, AAAI-27), `10 LLMs` evaluated, `300` BibTeX
-   entries parsed, `30+` (UROP applicants; the only first-year selected).
+   first-author oral paper at the TGA Bridge, AAAI-27), `10 LLMs` evaluated,
+   `300` BibTeX entries parsed, `30+` (UROP applicants; the only first-year
+   picked).
 4. **Ticker:** decorative skills marquee (`aria-hidden`).
 5. **01 Research** (`#work`): three `.job` rows in the CV's order: UROP
    (full-time, with the pipeline code link), Volunteer Research Assistant,
@@ -102,8 +103,8 @@ CNAME, .nojekyll        Custom domain; stops Pages running Jekyll. Keep both.
    role, org, dates, points. The bullet text matches the CV's sentences and
    order. The UROP code link sits on the pipeline bullet.
 6. **02 Publication** (`#publication`): LARP, as a `.job` row with no points
-   (title, author, venue). Venue line: Accepted, Toward General
-   Autoformalization (TGA) Bridge, AAAI-27. Keep the heading one word:
+   (title, author, venue). Venue line: Toward General Autoformalization
+   (TGA) Bridge at AAAI-27. Accepted: oral and poster. Keep the heading one word:
    "Publications" is 1px too wide at 320px.
 7. **03 Projects:** seven `.project` cards in two columns. First is the
    current one, Model Diversity in Multi-Agent LLM Deliberation (Dr Adrian
@@ -116,7 +117,7 @@ CNAME, .nojekyll        Custom domain; stops Pages running Jekyll. Keep both.
    (`#certificate`). `.facts` lists in a `.split`. Education is the Royal
    Holloway degree, with the First Year (International Year One) result
    inside that one entry: First Class (74%), Mathematical Methods 94%,
-   Mathematical Structures 80%. The Excellence Scholarship, the UKCISA
+   Structures 80%. The Excellence Scholarship, the UKCISA
    award, the invited Master's-level Advanced Studies seminars and research
    interests are Achievements. None of those rows are leadership roles.
    Leadership keeps the extra true details from the previous CV (workshops,
